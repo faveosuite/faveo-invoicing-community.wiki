@@ -89,3 +89,7 @@
 
 **GEOIP**
 * On registration form, country, state, city, timezone shows automatically based on IP address
+
+**Email Templates**
+* Change the content of all the emails that go out from the system
+* Change the subject of all the emails that go out from the system
