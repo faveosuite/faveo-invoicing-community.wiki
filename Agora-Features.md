@@ -7,7 +7,9 @@
 * Change Password
 * Edit profile
 
-**Client panel**
+### Client panel
+
+**My Account**
 * See previous orders
 * Place new orders
 * Print invoice
