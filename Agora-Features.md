@@ -21,7 +21,7 @@
 ### Admin Panel
 
 **Product**
-* Add new products
+* [Add Product](https://github.com/ladybirdweb/agorainvoicing/wiki/Add-Products)
 * Add different types of products
 * Products can be associated with tax class
 * Define selling price and sales price
