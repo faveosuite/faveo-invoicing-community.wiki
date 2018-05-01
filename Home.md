@@ -9,3 +9,5 @@ Welcome to the Agora Invoicing wiki!
 **Administrator's Guide**
 
 **Client Panel**
+
+**Contribute & Feedback**
