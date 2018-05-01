@@ -1,4 +1,4 @@
-> These are generic instructions for Apache configuration for Faveo.
+> These are generic instructions for Apache configuration for Agora.
 
 Before installing Agora, make sure that Apache **mod_rewrite** is enabled and **mod_security** is disabled.
 
