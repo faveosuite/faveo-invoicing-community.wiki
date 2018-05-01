@@ -7,3 +7,6 @@
 **Administrator's Guide**
 
 **Client Panel**
+
+**Contribute & Feedback**
+* [Contribution Guide](https://github.com/ladybirdweb/agorainvoicing/wiki/Contribution-Guide)
