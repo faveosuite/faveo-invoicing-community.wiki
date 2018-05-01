@@ -9,7 +9,7 @@ To Contribute to Agora Invoicing open source version, do read and follow below g
 # Guides
 **Programming standards:** https://docs.google.com/document/d/1cPwRfkw5BMD9t0CLxDz-5wnPcpZGUjMT4ZR37CZn49U/
 
-**Code of conduct:** https://github.com/ladybirdweb/faveo-helpdesk/blob/master/code_of_conduct.md
+**Code of conduct:** https://github.com/ladybirdweb/agorainvoicing/blob/master/code_of_conduct.md
 
 **PHP code standards tools and their usage:** https://docs.google.com/document/d/1EfKx04t_wv_e5n8suZsM2MQHv5_ELDgGQ8HfmShCbXo/
 
