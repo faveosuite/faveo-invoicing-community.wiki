@@ -1,5 +1,5 @@
 New Products can be created here.Various options (Name,description,plans etc)  related to the products are listed here and need to be filled for the creation of product.
-To create a new help topic, follow these steps: Go to** Admin Panel> Products >Add Products >** or Go to ** Admin Panel> Products >All Products > Create**
+To create a new help topic, follow these steps: Go to **Admin Panel> Products >Add Products >** or Go to **Admin Panel> Products >All Products > Create**
 A brief summary of all the options in this section is listed below:
 
 **Name:**  Name of the Product can be created here..This field is mandatory.
