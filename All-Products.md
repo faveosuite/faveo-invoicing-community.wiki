@@ -14,11 +14,11 @@ Various option in this page are briefly described below:
 
 **File retrieval** This containes two Radio Buttons
 
- * Github 
+ * **Github** 
        When this radio button is selected that means the admin  wants to retrive his files from Gihub Repository where the selected product is located.In Order to do that the admin need to enter The Github owner and the Repository Name of that owner. The latest version of that Product is automatically updated from the repository when the user saves the details.
 Remember that the Admin has to to enter his Github details by going into **Settings > Github** for this to automaticallu update the version No. and also to download the product from that repository.
 
- *Filesystem
+ * **Filesystem**
        When this radio button is selected that means the admin wants to add and retrieve his files from his filesystem.A Datatable is displayed at the bottom bottom of the page where an option for **Add Files** is there at the right-top.When that button is selected ,a modal  pops up which asks for various details for the file that is to be added.
      In this popup various fields like **Product Name ,Title,Description, Version ,Files** is present which need to be entered .The file uploaded here gets saved into the filesystem which can later be retrieved  when the product is downloaded.
 
