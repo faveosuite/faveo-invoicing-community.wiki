@@ -2,3 +2,4 @@
 * [Server Requirement](https://github.com/ladybirdweb/agorainvoicing/wiki/Server-Requirements)
 * [Installation with Apache 2.4](https://github.com/ladybirdweb/agorainvoicing/wiki/Installation-with-Apache-2.4)
 * [Installation with cPanel](https://github.com/ladybirdweb/agorainvoicing/wiki/Installation-with-cPanel)
+* [Cron Job or any Job scheduler](https://github.com/ladybirdweb/agorainvoicing/wiki/Cron-Job-or-any-Job-scheduler)
