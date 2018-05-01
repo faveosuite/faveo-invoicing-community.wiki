@@ -13,7 +13,8 @@ Various option in this page are briefly described below:
 **Image**  This option allows the admin to select an image for the Product.
 
 **File retrieval** This containes two Radio Buttons
- *Github 
+
+ * Github 
        When this radio button is selected that means the admin  wants to retrive his files from Gihub Repository where the selected product is located.In Order to do that the admin need to enter The Github owner and the Repository Name of that owner. The latest version of that Product is automatically updated from the repository when the user saves the details.
 Remember that the Admin has to to enter his Github details by going into **Settings > Github** for this to automaticallu update the version No. and also to download the product from that repository.
 
