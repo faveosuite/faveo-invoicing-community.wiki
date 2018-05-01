@@ -33,5 +33,5 @@ is selected the product won't be displayed on the client panel.Only when the che
 
 
 
-
+Click on **Save** to retain the Product details
 
