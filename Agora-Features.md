@@ -77,11 +77,8 @@
 * [Templates](https://github.com/ladybirdweb/agorainvoicing/wiki/Templates)
 * [Github](https://github.com/ladybirdweb/agorainvoicing/wiki/Github)
 * [MailChimp](https://github.com/ladybirdweb/agorainvoicing/wiki/Mail-Chimp)
-* Change client panel logo
-* Define company contact details for invoice and display on the website
-* Email SMTP setting
-* Mail chimp integration
-* Github integration for download products
+* [Tax](https://github.com/ladybirdweb/agorainvoicing/wiki/Tax)
+
 
 **Payment Gateway**
 * Supports multiple payment gateways
