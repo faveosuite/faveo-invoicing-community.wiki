@@ -1,0 +1,3 @@
+In this section templates can be managed. Admin can change the content of all the emails that go out from the system from here. Also the name and type of template can be set here. All the templates are seeded by default and can be modified accordingly.
+
+Admin can also create and edit the templates and set its contents for sending the emails. Every template has a role define to it which can be accessed in Template Settings .Each template is seeded into settings table in the database which determines which template is to be sent on various occasions according to the template id.
