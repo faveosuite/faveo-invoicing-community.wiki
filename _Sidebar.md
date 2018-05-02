@@ -15,6 +15,7 @@
 
 **Users**
 * [All Users](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Users)
+* [View-Users](https://github.com/ladybirdweb/agorainvoicing/wiki/View-Users)
 
 **Settings**
 
