@@ -40,34 +40,7 @@
 
 **Pages**
 
-* Create pages in the backend which will show in the front end
-
-**Invoice**
-* View Invoice
-* Convert invoice to pdf for printing
-* Create invoice
-* Execute invoice/orders
-* View payment history of each invoice
-
-**User Search**
-* View all registered User
-* View user profile which will have order, payment history
-* Edit User
-* Create new users with client or admin role
-
-**Order Search**
-* View Order
-* Create new orders
-
-**Widgets**
-* Control the footer element of the client panel from here
-* Define your your own html to display in the foyer widget in the client panel
-* Social media icons on the website and links can be changed from here
-
-**Tax Classes**
-* Create various tax classes
-* Create taxes based on country, state etc
-* Composing tax option available
+* [All-Pages](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Pages)
 
 **Setting**
 
@@ -80,20 +53,19 @@
 * [Tax](https://github.com/ladybirdweb/agorainvoicing/wiki/Tax)
 
 
-**Payment Gateway**
-* Supports multiple payment gateways
-* Currently integrated with CCAvenue
+
+
+**Widgets**
+* Control the footer element of the client panel from here
+* Define your your own html to display in the foyer widget in the client panel
+* Social media icons on the website and links can be changed from here
+
 
 **Currency**
 * System supports multiple currency
 
-**Time Zone**
-* Every user can set there own time zone
-* On User registration timezone set automatically based on GEOIP
+
 
 **GEOIP**
 * On registration form, country, state, city, timezone shows automatically based on IP address
 
-**Email Templates**
-* Change the content of all the emails that go out from the system
-* Change the subject of all the emails that go out from the system
