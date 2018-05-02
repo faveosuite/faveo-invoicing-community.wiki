@@ -14,6 +14,7 @@
 * [Coupons](https://github.com/ladybirdweb/agorainvoicing/wiki/Coupons)
 
 **Users**
+* [All Users](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Users)
 
 **Settings**
 
