@@ -34,6 +34,10 @@
 
 * [All-Orders](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Orders)
 
+**Invoice**
+
+* [All-Invoice](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Invoices)
+
 **Pages**
 
 * Create pages in the backend which will show in the front end
