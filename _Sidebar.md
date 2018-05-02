@@ -25,6 +25,9 @@
 
 * [All-Invoices](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Invoices)
 
+**Pages**
+
+
 **Settings**
 
 * [System-Settings](https://github.com/ladybirdweb/agorainvoicing/wiki/System-Settings)
