@@ -19,11 +19,11 @@
 
 **Orders**
 
-[All-Orders](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Orders)
+* [All-Orders](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Orders)
 
 **Invoice**
 
-[All-Invoices](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Invoices)
+* [All-Invoices](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Invoices)
 
 **Settings**
 
