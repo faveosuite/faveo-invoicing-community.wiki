@@ -4,7 +4,7 @@
 * [Installation with cPanel](https://github.com/ladybirdweb/agorainvoicing/wiki/Installation-with-cPanel)
 * [Cron Job or any Job scheduler](https://github.com/ladybirdweb/agorainvoicing/wiki/Cron-Job-or-any-Job-scheduler)
 
-## Administrator's Guide
+## Admin Panel
 
 **Products** 
 
@@ -27,6 +27,7 @@
 
 **Pages**
 
+* [All-Pages](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Pages)
 
 **Settings**
 
