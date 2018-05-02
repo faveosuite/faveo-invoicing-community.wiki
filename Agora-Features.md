@@ -30,12 +30,7 @@
 * [All Users](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Users)
 * [View-Users](https://github.com/ladybirdweb/agorainvoicing/wiki/View-Users)
 
-
-**Coupon Code**
-* Can have defined no of usage
-* Can have expiry date
-* Can be associated with specific product
-* Can be percentage of cost of fixed discount amount
+**Orders**
 
 **Pages**
 * Create pages in the backend which will show in the front end
