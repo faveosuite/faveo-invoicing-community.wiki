@@ -13,6 +13,9 @@
 * [Plans](https://github.com/ladybirdweb/agorainvoicing/wiki/Plans)
 * [Coupons](https://github.com/ladybirdweb/agorainvoicing/wiki/Coupons)
 
+
+**Settings**
+
 **Client Panel**
 
 **Contribute & Feedback**
