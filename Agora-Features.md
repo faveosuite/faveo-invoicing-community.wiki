@@ -26,12 +26,10 @@
 * [Plans](https://github.com/ladybirdweb/agorainvoicing/wiki/Plans)
 * [Coupons](https://github.com/ladybirdweb/agorainvoicing/wiki/Coupons)
 
+**Users**
 
-**Product Group**
-* Group similar products together
 
-**Product Bundle**
-* Add multiple product into a package/bundle to sell together
+
 
 **Coupon Code**
 * Can have defined no of usage
