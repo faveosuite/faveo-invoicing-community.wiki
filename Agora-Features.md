@@ -76,6 +76,7 @@
 * [E-Mail Settings](https://github.com/ladybirdweb/agorainvoicing/wiki/Email-Settings)
 * [Templates](https://github.com/ladybirdweb/agorainvoicing/wiki/Templates)
 * [Github](https://github.com/ladybirdweb/agorainvoicing/wiki/Github)
+* [MailChimp](https://github.com/ladybirdweb/agorainvoicing/wiki/Mail-Chimp)
 * Change client panel logo
 * Define company contact details for invoice and display on the website
 * Email SMTP setting
