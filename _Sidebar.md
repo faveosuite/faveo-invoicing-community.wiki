@@ -21,6 +21,8 @@
 
 [All-Orders](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Orders)
 
+**Invoice**
+
 
 **Settings**
 
