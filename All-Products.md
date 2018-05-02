@@ -1,5 +1,7 @@
 This module will allow admin to view all the Products Details and edit them.Also the create  button present at the top will redirect the admin to the Add Products Page  which is described in the Add Product Section.If the Product is of Type **Download** while creating the Product,a Download Button will appear to download it either from the Github or the Filesystem.
+
 To edit a product Go to **Admin Panel> Products >All Products >Edit**
+
 Various option in this page are briefly described below:
 
 **Name:**  This option displays the Name of the Product that is to be edited.
