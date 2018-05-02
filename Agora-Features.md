@@ -73,6 +73,7 @@
 
 * [System-Setting](https://github.com/ladybirdweb/agorainvoicing/wiki/System-Settings)
 * [Error-Logs](https://github.com/ladybirdweb/agorainvoicing/wiki/Error-Logs)
+* [E-Mail Settings](https://github.com/ladybirdweb/agorainvoicing/wiki/Email-Settings)
 * Change client panel logo
 * Define company contact details for invoice and display on the website
 * Email SMTP setting
