@@ -70,6 +70,8 @@
 * Composing tax option available
 
 **Setting**
+
+* [System-Setting](https://github.com/ladybirdweb/agorainvoicing/wiki/System-Settings)
 * Change client panel logo
 * Define company contact details for invoice and display on the website
 * Email SMTP setting
