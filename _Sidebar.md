@@ -16,6 +16,8 @@
 
 **Settings**
 
+* [System-Settings](https://github.com/ladybirdweb/agorainvoicing/wiki/System-Settings)
+
 **Client Panel**
 
 **Contribute & Feedback**
