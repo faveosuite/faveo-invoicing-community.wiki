@@ -18,6 +18,7 @@
 
 * [System-Settings](https://github.com/ladybirdweb/agorainvoicing/wiki/System-Settings)
 * [Error-Logs](https://github.com/ladybirdweb/agorainvoicing/wiki/Error-Logs)
+* [E-Mail Settings](https://github.com/ladybirdweb/agorainvoicing/wiki/Email-Settings)
 
 **Client Panel**
 
