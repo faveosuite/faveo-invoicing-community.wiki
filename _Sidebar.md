@@ -22,6 +22,7 @@
 * [Templates](https://github.com/ladybirdweb/agorainvoicing/wiki/Templates)
 * [Github](https://github.com/ladybirdweb/agorainvoicing/wiki/Github)
 * [MailChimp](https://github.com/ladybirdweb/agorainvoicing/wiki/Mail-Chimp)
+* [Tax](https://github.com/ladybirdweb/agorainvoicing/wiki/Tax)
 
 **Client Panel**
 
