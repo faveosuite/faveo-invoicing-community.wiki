@@ -21,6 +21,7 @@
 * [E-Mail Settings](https://github.com/ladybirdweb/agorainvoicing/wiki/Email-Settings)
 * [Templates](https://github.com/ladybirdweb/agorainvoicing/wiki/Templates)
 * [Github](https://github.com/ladybirdweb/agorainvoicing/wiki/Github)
+* [MailChimp](https://github.com/ladybirdweb/agorainvoicing/wiki/Mail-Chimp)
 
 **Client Panel**
 
