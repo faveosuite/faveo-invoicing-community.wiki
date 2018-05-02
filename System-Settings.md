@@ -1,4 +1,4 @@
-This module in the setting section of the Billing Application helps to configure the details of the Company using the Application.This section can be accessed by going to **Admin Panel > Settings > Setting > System Setting**.It has following fields listed that can be filled:
+This module in the setting section of the Billing Application helps to configure the details of the Company using the Application.This section can be accessed by going to **Admin Panel > Settings > Setting > System Setting**. It has following fields listed that can be filled:
 
 **Company:** Name of the Company using the Application
 
