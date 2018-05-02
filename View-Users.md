@@ -1,5 +1,5 @@
 This page can be accessed by going to **Admin Panel > Users > All Users > View**. 
-Here the cmplete details of the User can be seen. At the right-top corner is an option for generating the invoice manually by admin. when this dropdown is selected a page opens up which has following options
+Here the complete details of the User can be seen. At the right-top corner is an option for generating the invoice manually by admin. when this dropdown is selected a page opens up which has following options
 
 * Product : Here from the dropdown select the Product for which the invoice has to be generated is selected.
 
