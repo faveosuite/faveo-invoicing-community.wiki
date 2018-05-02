@@ -8,9 +8,9 @@
 
 **Products** 
 
-[Add Product](https://github.com/ladybirdweb/agorainvoicing/wiki/Add-Products)
-[All Product](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Products)
-[Plans](https://github.com/ladybirdweb/agorainvoicing/wiki/Plans)
+* [Add Product](https://github.com/ladybirdweb/agorainvoicing/wiki/Add-Products)
+* [All Product](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Products)
+* [Plans](https://github.com/ladybirdweb/agorainvoicing/wiki/Plans)
 
 **Client Panel**
 
