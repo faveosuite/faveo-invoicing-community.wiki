@@ -22,8 +22,8 @@
 
 **Product**
 * [Add Product](https://github.com/ladybirdweb/agorainvoicing/wiki/Add-Products)
-
 * [All Product](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Products)
+* [Plans](https://github.com/ladybirdweb/agorainvoicing/wiki/Plans)
 * Add different types of products
 * Products can be associated with tax class
 * Define selling price and sales price
