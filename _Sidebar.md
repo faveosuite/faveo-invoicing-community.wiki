@@ -44,3 +44,5 @@
 ## Contribute & Feedback
 * [Contribution Guide](https://github.com/ladybirdweb/agorainvoicing/wiki/Contribution-Guide)
 * [Support the community edition](https://github.com/ladybirdweb/agorainvoicing/wiki/Support-the-community-edition)
+
+## API
