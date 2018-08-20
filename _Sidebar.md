@@ -1,4 +1,4 @@
-**Installation and Upgrade Guide**
+## Installation and Upgrade Guide
 * [Server Requirement](https://github.com/ladybirdweb/agorainvoicing/wiki/Server-Requirements)
 * [Installation with Apache 2.4](https://github.com/ladybirdweb/agorainvoicing/wiki/Installation-with-Apache-2.4)
 * [Installation with cPanel](https://github.com/ladybirdweb/agorainvoicing/wiki/Installation-with-cPanel)
@@ -39,8 +39,8 @@
 * [MailChimp](https://github.com/ladybirdweb/agorainvoicing/wiki/Mail-Chimp)
 * [Tax](https://github.com/ladybirdweb/agorainvoicing/wiki/Tax)
 
-**Client Panel**
+## Client Panel
 
-**Contribute & Feedback**
+## Contribute & Feedback
 * [Contribution Guide](https://github.com/ladybirdweb/agorainvoicing/wiki/Contribution-Guide)
 * [Support the community edition](https://github.com/ladybirdweb/agorainvoicing/wiki/Support-the-community-edition)
