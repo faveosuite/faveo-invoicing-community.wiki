@@ -46,3 +46,8 @@
 * [Support the community edition](https://github.com/ladybirdweb/agorainvoicing/wiki/Support-the-community-edition)
 
 ## API
+* [Overview](https://github.com/ladybirdweb/agorainvoicing/wiki/API-Overview)
+* [Check the Domain](https://github.com/ladybirdweb/agorainvoicing/wiki/Check-the-Domain)
+* [Download](https://github.com/ladybirdweb/agorainvoicing/wiki/Download)
+* [Latest Version](https://github.com/ladybirdweb/agorainvoicing/wiki/Latest-Version)
+
