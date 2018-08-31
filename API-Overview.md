@@ -18,6 +18,7 @@ The HTTP API currently supports the following response formats:
 
 ### Requesting a specific Response Format
 You can specify the required Response Format as an extension to the URL path as illustrated below:
+
 **Example (JSON):** /api/v1/json
 
 **Example (XML):** /api/v1/xml
