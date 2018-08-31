@@ -8,7 +8,7 @@ This document is explaining how to call a Faveo api and what will be response fo
 It is a good practice to URL encode all values when sending them via the HTTP API. This is especially required when Customer details, Contact details, Passwords, etc. contain special characters.
 Additional Information
 
-HTML URL Encoding Reference
+[HTML URL Encoding Reference](https://www.w3schools.com/tags/ref_urlencode.asp)
 
 ## Response Formats
 ### Available Response Formats
