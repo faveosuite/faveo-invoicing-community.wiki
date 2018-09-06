@@ -1,34 +1,47 @@
-Description:
-Check the access from authorized domain
+ ### Description:<br/>
+Check the access from authorized domain<br/>
 
-URL: api/check-url
-Parameters:
+### URL: <br/>
+api/check-url
+<br/>
+### Parameters:
 
-Name
-Data Type
-Required / Optional
-Description
-url
-String
-Required
-Domain name of your application
 
-HTTP Method: GET
-Response Format: JSON
-Response:
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Name</b></th>
+    <th class="tg-yw4l"><b>Datatype</b></th>
+    <th class="tg-yw4l"><b>Required/Optional</b></th>
+   <th class="tg-yw4l"><b>Description</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">url</td>
+    <td class="tg-yw4l">String</td>
+    <td class="tg-yw4l">Required</td>
+<td class="tg-yw4l">Domain name of your application</td>
+  </tr>
+
+</table>
+
+
+### HTTP Method:<br/>
+ GET
+### Response Format:<br/>
+ JSON
+### Response:
 Return result success/fails
 
-JSON Response Example:
-Success Response :
+### JSON Response Example:
+### Success Response :
 {
   "result": "success"
 }
 
-Fails Response:
+### Fails Response:
  {
   "result": "fails"
-}
-Error Response:
+}<br/>
+### Error Response:
  {
   "error": "Undefined variable: s"
 }
