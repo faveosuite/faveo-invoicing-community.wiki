@@ -5,7 +5,7 @@ Download the application file from agora billing
 https://www.faveohelpdesk.com/billing/public/download/faveo
 
 <br/>
-### Paramater
+ Paramaters:
 <br/>
 
 <table class="tg">
