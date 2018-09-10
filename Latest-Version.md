@@ -40,7 +40,7 @@ Return result success/fails
 
 }
 
-### Validattion Fail Response:
+### Validation Fail Response:
  {
   "error": "Undefined variable: s"
 }{
