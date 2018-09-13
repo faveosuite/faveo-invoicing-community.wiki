@@ -40,6 +40,7 @@
 * [Tax](https://github.com/ladybirdweb/agorainvoicing/wiki/Tax)
 
 ## Client Panel
+* [Pricing](https://github.com/ladybirdweb/agorainvoicing/wiki/Pricing)
 
 ## Contribute & Feedback
 * [Contribution Guide](https://github.com/ladybirdweb/agorainvoicing/wiki/Contribution-Guide)
