@@ -42,6 +42,7 @@
 ## Client Panel
 * [Pricing](https://github.com/ladybirdweb/agorainvoicing/wiki/Pricing)
 * [Cart](https://github.com/ladybirdweb/agorainvoicing/wiki/Cart)
+* [Checkout](https://github.com/ladybirdweb/agorainvoicing/wiki/Checkout)
 
 ## Contribute & Feedback
 * [Contribution Guide](https://github.com/ladybirdweb/agorainvoicing/wiki/Contribution-Guide)
