@@ -44,6 +44,7 @@
 * [Cart](https://github.com/ladybirdweb/agorainvoicing/wiki/Cart)
 * [Checkout](https://github.com/ladybirdweb/agorainvoicing/wiki/Checkout)
 * [Contact Us](https://github.com/ladybirdweb/agorainvoicing/wiki/Contact-Us)
+* [My-Orders](https://github.com/ladybirdweb/agorainvoicing/wiki/My-Orders)
 
 ## Contribute & Feedback
 * [Contribution Guide](https://github.com/ladybirdweb/agorainvoicing/wiki/Contribution-Guide)
