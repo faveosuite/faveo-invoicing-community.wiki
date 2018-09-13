@@ -38,6 +38,7 @@
 * [Github](https://github.com/ladybirdweb/agorainvoicing/wiki/Github)
 * [MailChimp](https://github.com/ladybirdweb/agorainvoicing/wiki/Mail-Chimp)
 * [Tax](https://github.com/ladybirdweb/agorainvoicing/wiki/Tax)
+* [Api-Keys](https://github.com/ladybirdweb/agorainvoicing/wiki/Api-Keys)
 
 ## Client Panel
 * [Pricing](https://github.com/ladybirdweb/agorainvoicing/wiki/Pricing)
