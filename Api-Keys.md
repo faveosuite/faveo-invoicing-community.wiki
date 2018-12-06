@@ -31,7 +31,7 @@ Agora Invoicing is Integrated with Auto PHP Licenser. Here,the API Secret and th
 * If a User or the Admin changes the domain name (Reissues the License) of a user, his license on that domain will be cancelled and all the Installation on that domain will be aborted..
 * The User can transfer all his files and Database to the newly licensed domain and the Licensing Script would automatically get installed on that domain once the user Logs Into the dashboard.
 * A User can run the Application on multiple Servers, only if the access is given from Admin Section.
-In the Agora Invoicing Admin Panel > Product section, if the option for Perpetual License is turned off, then no expiry date for the Licensed Product will be generated(In our case for Enterprise Products) and the license will be valid perpetually. However, the domain restriction will persist.
+In the Agora Invoicing Admin Panel > Product section, if the option for Perpetual License is turned off, then no expiry date for the Licensed Product will be generated and the license will be valid perpetually. However, the domain restriction will persist.
 * License Verification Period by default will be set as 2  days, ie, on every 2 days License Verification will be performed and if the expiry date matches, the Installation is aborted till the time the license is renewed. Ex- If the check is performed 22/11/2018 and the license expires on 23/11/2018, the Installation gets aborted on 24/11/2018, since the verification check is 2 days.
 * Cancellation of Licensing on a particular domain or all the domains of a User can be controlled from the Licensing Admin Section.
 
