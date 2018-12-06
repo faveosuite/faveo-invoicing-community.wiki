@@ -31,3 +31,8 @@ Below is explanation of each license
 * No Expiry date will be generated for this order
 * No Expiry date for support ending will be generated
 * No Expiry date for product updates will be generated
+
+**License type permissions**
+* Generate product expiry date
+* Generate product update end date
+* Generate product support end date
