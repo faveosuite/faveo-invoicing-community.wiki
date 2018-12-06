@@ -3,7 +3,7 @@ Get latest version of your product
 <br/>
 
 ### URL: <br/>
-https://www.faveohelpdesk.com/billing/public/version/latest
+https://billing.faveohelpdesk.com/version/latest
 
 <br/>
 ### Parameters:
