@@ -4,7 +4,7 @@ The steps are as follows
 
 - Go to cPanel's **Subdomains** menu
 - Add a subdomain named **support**
-- By default, cPanel will then create a webroot folder (document root) for your subdomain at `/support.mydomain.com/`
+- By default, cPanel will then create a webroot folder (document root) for your subdomain at `/billing.mydomain.com/`
 - Upload Agora source files to the subdomain webroot folder. The file structure should look like this: 
 
 ![Cron](https://www.faveohelpdesk.com/user-manual/images/cpanel/cpanel1.jpg)
@@ -13,6 +13,6 @@ The steps are as follows
 
 ![Cron](https://www.faveohelpdesk.com/user-manual/images/cpanel/cpanel2.jpg)
 
-- Now you can access Agora at: `https://support.mydomain.com`. Follow the web installation wizard and you will get agora installed on your own host.
+- Now you can access Agora at: `https://billing.mydomain.com`. Follow the web installation wizard and you will get agora installed on your own host.
 
 **Note:** if you are on other web hosting manager like Plesk, DirectAdmin, Kloxo... the same rules apply. The key is to set Agora `public` folder as the document root of your domain or subdomain.
