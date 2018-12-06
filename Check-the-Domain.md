@@ -2,7 +2,7 @@
 Check the access from authorized domain<br/>
 
 ### URL: <br/>
-api/check-url
+api/v1/check-url
 <br/>
 ### Parameters:
 
