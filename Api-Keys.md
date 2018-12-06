@@ -20,7 +20,7 @@ Msg91 Key provide by msg91 can be entered here for verifying the user registered
 
 These can be entered for fetching the tweets from companies twitter account in the footer section.
 
-**License Manager**
+**Auto PHP Licenser**
 
 Agora Invoicing is Integrated with [Auto PHP Licenser](https://codecanyon.net/item/auto-php-licenser/19720092). Here,the API Secret and the API URL can be entered which is provided from the Auto PHP Licenser Dashboard. Once the API Key and API Url is entered and the License Manager Status is on, whenever the user or Product is created or updated it Automatically gets added to Auto PHP Licenser Admin Section.
 
