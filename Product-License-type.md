@@ -1,4 +1,4 @@
-Agora billing has 4 defalt license type
+Agora billing has 5 default license type
 * SaaS paid
 * SaaS free
 * Download recurring
@@ -27,7 +27,7 @@ Below is explanation of each license
 * Grace period till this product can be used will be generated
 * Termination date for this product will be generated, on reaching product termination date, product will stop working
 
-**Download open sourcr**
+**Download open source**
 * No Expiry date will be generated for this order
 * No Expiry date for support ending will be generated
 * No Expiry date for product updates will be generated
