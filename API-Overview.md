@@ -2,7 +2,7 @@ The HTTP API provides a simple way to integrate the functionality of our Faveo A
 
 This document is explaining how to call a Faveo api and what will be response format.
 
-**Base Url :**  https://www.billing.faveohelpdesk.com
+**Base Url :**  https://billing.faveohelpdesk.com
 
 ### Getting Started
 **Note**
