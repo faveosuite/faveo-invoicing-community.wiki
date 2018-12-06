@@ -1,4 +1,4 @@
-The Faveo has a few system requirements.
+The Agora has a few system requirements.
 
 * **Operating System:** Linux (RedHat, Fedora, CentOS, Debian, Ubuntu, etc.). We have not yet tested on Windows or Mac OS for production.  
 * **PHP Version:** 7.2 or higher. 
@@ -23,10 +23,10 @@ If you are unsure whether your server meets these requirements, please check wit
 
 **Faveo Probe:**
 
-Use Faveo probe to test if your server is suitable to install/run Faveo
+Use Faveo probe to test if your server is suitable to install/run Agora
 
 **Link:** https://github.com/ladybirdweb/faveo-probe
 
 **PS:** Faveo probe cannot test if pretty url or search engine friendly url's are enabled on your server
 
-After the server configuration has been done and above listed items are installed and configured you can get started with Faveo installation as listed [here](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard) 
+After the server configuration has been done and above listed items are installed and configured you can get started with Agora installation using GUI installation wizard
