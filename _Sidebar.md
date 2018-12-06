@@ -12,6 +12,7 @@
 * [All Product](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Products)
 * [Plans](https://github.com/ladybirdweb/agorainvoicing/wiki/Plans)
 * [Coupons](https://github.com/ladybirdweb/agorainvoicing/wiki/Coupons)
+* [License](https://github.com/ladybirdweb/agorainvoicing/wiki/Product-License-type)
 
 **Users**
 * [All Users](https://github.com/ladybirdweb/agorainvoicing/wiki/All-Users)
