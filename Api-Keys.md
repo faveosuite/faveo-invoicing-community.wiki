@@ -22,7 +22,7 @@ These can be entered for fetching the tweets from companies twitter account in t
 
 **License Manager**
 
-Agora Invoicing is Integrated with Auto PHP Licenser. Here,the API Secret and the API URL can be entered which is provided from the Auto PHP Licenser Dashboard. Once the API Key and API Url is entered and the License Manager Status is on, whenever the user or Product is created or updated it Automatically gets added to Auto PHP Licenser Admin Section.
+Agora Invoicing is Integrated with [Auto PHP Licenser](https://codecanyon.net/item/auto-php-licenser/19720092). Here,the API Secret and the API URL can be entered which is provided from the Auto PHP Licenser Dashboard. Once the API Key and API Url is entered and the License Manager Status is on, whenever the user or Product is created or updated it Automatically gets added to Auto PHP Licenser Admin Section.
 
 * After the User purchases a Product(completes the Payment), a license is generated for the User on the domain entered in the Cart Section.
 * The Licensing Script Installation(and the Application Installation) will only be allowed on the domain registered above. (with and without www)
