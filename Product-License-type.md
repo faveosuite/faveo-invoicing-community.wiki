@@ -35,4 +35,5 @@ Below is explanation of each license
 **License type permissions**
 * Generate product expiry date
 * Generate product update end date
+  * User can download the releases available till the product updates expiry date
 * Generate product support end date
