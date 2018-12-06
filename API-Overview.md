@@ -27,3 +27,6 @@ You can specify the required Response Format as an extension to the URL path as 
 **Note**
 * JSON response is returned by default, if no response format is specified.
 * XML response API is still under construction. ONLY JSON AVAILABLE FOR NOW
+
+PS:
+If you are using [phpmillion  Auto PHP Licenser](https://www.phpmillion.com/) with Agora then use there API's instead of Agora API's
