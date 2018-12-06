@@ -44,5 +44,8 @@ api/v1/download/product
 ### Response Format:<br/>
  JSON
 ### Response format:
-Success : HEADER stream a file
-
+### Success : HEADER stream a file
+### Error Response:
+{
+    "error": "Trying to get property of non-object"
+}
