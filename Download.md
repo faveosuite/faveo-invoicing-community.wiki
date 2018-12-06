@@ -18,7 +18,7 @@ api/v1/download/product
   <tr>
 <td class="tg-yw4l">Domain</td>
     <td class="tg-yw4l">String</td>
-    <td class="tg-yw4l">Required</td>
+    <td class="tg-yw4l">Optional</td>
 <td class="tg-yw4l">Domain name of your application. Encrypt with Faveo public key</td>
   </tr>
 <tr>
