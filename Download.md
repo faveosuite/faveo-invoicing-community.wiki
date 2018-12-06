@@ -10,6 +10,7 @@ api/v1/download/product
 
 <table class="tg">
   <tr>
+    <th class="tg-yw4l"><b>Name</b></th>
     <th class="tg-yw4l"><b>Datatype</b></th>
     <th class="tg-yw4l"><b>Required/Optional</b></th>
    <th class="tg-yw4l"><b>Description</b></th>
