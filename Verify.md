@@ -23,7 +23,7 @@ api/v2/serial
     <td class="tg-yw4l">Enter the domain</td>
     <td class="tg-yw4l">Enter Product Order No</td>
     <td class="tg-yw4l">Enter Product Serial Key</td>
-<td class="tg-yw4l">Intall or Check Update?</td>
+<td class="tg-yw4l">Install or Check Update?</td>
 <td class="tg-yw4l">Current Version</td>
 <td class="tg-yw4l">Product name/td>
   </tr>
