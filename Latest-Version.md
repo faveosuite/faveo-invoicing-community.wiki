@@ -19,7 +19,7 @@ api/v1/version/latest
   </tr>
   <tr>
     <td class="tg-yw4l">Title</td>
-    <td class="tg-yw4l">String/td>
+    <td class="tg-yw4l">String</td>
     <td class="tg-yw4l">Required</td>
 <td class="tg-yw4l">Name Of Your Product</td>
 
