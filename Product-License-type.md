@@ -33,6 +33,7 @@ Below is explanation of each license
 * No Expiry date for product updates will be generated
 
 **License type permissions**
+
 Below are the permissions that are available within a license.
 * Generate product expiry date
 * Generate product update end date
