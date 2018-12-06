@@ -10,13 +10,11 @@ api/v1/download/product
 
 <table class="tg">
   <tr>
-    <th class="tg-yw4l"><b>Name</b></th>
     <th class="tg-yw4l"><b>Datatype</b></th>
     <th class="tg-yw4l"><b>Required/Optional</b></th>
    <th class="tg-yw4l"><b>Description</b></th>
   </tr>
   <tr>
-    <td class="tg-yw4l">domain</td>
     <td class="tg-yw4l">String</td>
     <td class="tg-yw4l">Required</td>
 <td class="tg-yw4l">Domain name of your application. Encrypt with Faveo public key</td>
