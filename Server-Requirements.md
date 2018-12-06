@@ -5,7 +5,7 @@ The Agora has a few system requirements.
 * **MySQL Version:** >= 5.x.  
 * **Application server:** Apache, Nginx. Make sure pretty url or search engine friendly url are enabled in the web server
 
-Below are the PHP extensions that are required for installing Faveo:
+Below are the PHP extensions that are required for installing Agora:
 
 * OpenSSL PHP Extension
 * PDO PHP Extension
