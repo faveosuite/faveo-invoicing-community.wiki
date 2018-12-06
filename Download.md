@@ -2,7 +2,7 @@
 Download the application file from agora billing
 <br />
 ### URL: <br/>
-https://www.faveohelpdesk.com/billing/public/download/faveo
+https://billing.faveohelpdesk.com/download/faveo
 
 <br/>
  Paramaters:
