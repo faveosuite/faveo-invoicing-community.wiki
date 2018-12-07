@@ -41,11 +41,15 @@ api/v1/download/product
 
 ### HTTP Method:<br/>
  POST
+
 ### Response Format:<br/>
  JSON
-### Response format:
+
+### Response:
 ### Success : HEADER stream a file
-### Error Response:
+
+### JSON Response Example:
+**Error Response:**
 {
     "error": "Trying to get property of non-object"
 }
