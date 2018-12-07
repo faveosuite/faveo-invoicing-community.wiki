@@ -46,10 +46,11 @@ api/v1/download/product
  JSON
 
 ### Response:
-Success : HEADER stream a file
+Return result success/fails
 
 ### JSON Response Example:
 **Error Response:**
 {
     "error": "Trying to get property of non-object"
-}
+}<br/>
+Success : HEADER stream a file
