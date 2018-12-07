@@ -41,7 +41,7 @@ Return result success/fails
 {
     "version": "1.9.18"
 }<br/>
-**Validation Fails Response:**
+**Validation Failed Response:**
 {
     "error": {
         "title": [
