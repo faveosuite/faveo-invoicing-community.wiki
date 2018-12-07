@@ -1,5 +1,5 @@
   ### Description:<br/>
-To Verify Details for Installing or checking the latest Update for the Product, call this API with the required parameters mentioned.
+To Verify Details for Installing or checking the latest Update for the Product, call this API with the required parameters mentioned below.
 <br/>
 
 ### URL: <br/>
