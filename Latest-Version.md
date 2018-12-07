@@ -37,11 +37,11 @@ api/v1/version/latest
 Return result success/fails
 
 ### JSON Response Example:
-### Success Response :
+**Success Response :**
 {
     "version": "1.9.18"
-}
-### Validation Fails Response:
+}<br/>
+**Validation Fails Response:**
 {
     "error": {
         "title": [
@@ -49,8 +49,8 @@ Return result success/fails
         ]
     }
 }
-
-### Error Response:
+<br/>
+**Error Response:**
  {
   "error": "message"
 }
