@@ -32,16 +32,16 @@ api/v1/check-url
 Return result success/fails
 
 ### JSON Response Example:
-### Success Response :
+**Success Response :**
 {
   "result": "success"
 }
 
-### Fails Response:
+**Fails Response:**
  {
   "result": "fails"
 }<br/>
-### Error Response:
+**Error Response:**
  {
   "error": "Undefined variable: s"
 }
