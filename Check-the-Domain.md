@@ -35,7 +35,7 @@ Return result success/fails
 **Success Response :**
 {
   "result": "success"
-}
+}<br/>
 **Fails Response:**
  {
   "result": "fails"
