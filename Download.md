@@ -46,7 +46,7 @@ api/v1/download/product
  JSON
 
 ### Response:
-### Success : HEADER stream a file
+Success : HEADER stream a file
 
 ### JSON Response Example:
 **Error Response:**
