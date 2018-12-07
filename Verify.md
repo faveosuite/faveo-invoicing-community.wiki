@@ -74,8 +74,8 @@ api/v2/serial
 Return result success/fails
 
 ### JSON Response Example:
-### Success Response :
+**Success Response :**
 {"status":"success","message":"this-is-an-valid-request"}
-
-### Error Response:
+<br/>
+**Error Response:**
 {"status":"fails","message":"this-is-an-invalid-request"}
