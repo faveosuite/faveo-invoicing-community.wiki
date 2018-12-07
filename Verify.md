@@ -21,7 +21,7 @@ api/v2/serial
     <td class="tg-yw4l">Domain</td>
     <td class="tg-yw4l">String</td>
     <td class="tg-yw4l">Optional</td>
-<td class="tg-yw4l">Enter Your Domain Name/td>
+<td class="tg-yw4l">Enter Your Domain Name</td>
 
   </tr>
   <tr>
