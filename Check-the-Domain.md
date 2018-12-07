@@ -25,9 +25,9 @@ api/v1/check-url
 
 
 ### HTTP Method:<br/>
- GET
+GET
 ### Response Format:<br/>
- JSON
+JSON
 ### Response:
 Return result success/fails
 
@@ -36,7 +36,6 @@ Return result success/fails
 {
   "result": "success"
 }
-
 **Fails Response:**
  {
   "result": "fails"
