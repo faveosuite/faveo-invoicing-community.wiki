@@ -58,4 +58,4 @@
 * [Check the Domain](https://github.com/ladybirdweb/agorainvoicing/wiki/Check-the-Domain)
 * [Download](https://github.com/ladybirdweb/agorainvoicing/wiki/Download)
 * [Latest Version](https://github.com/ladybirdweb/agorainvoicing/wiki/Latest-Version)
-* [Verify](https://github.com/ladybirdweb/agorainvoicing/wiki/Verify)
+* [Verify Product](https://github.com/ladybirdweb/agorainvoicing/wiki/Verify-Product)
