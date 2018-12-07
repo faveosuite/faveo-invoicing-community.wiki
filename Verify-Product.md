@@ -1,5 +1,5 @@
   ### Description:<br/>
-Verify Details for Installing or checking latest Update fr the Product
+To Verify Details for Installing or checking the latest Update for the Product, call this API with the required parameters mentioned.
 <br/>
 
 ### URL: <br/>
