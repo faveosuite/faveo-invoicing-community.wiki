@@ -1,6 +1,5 @@
 Agora billing has 5 default license type
-* SaaS paid
-* SaaS free
+* SaaS
 * Download recurring
 * Download perpetual
 * Download open source
