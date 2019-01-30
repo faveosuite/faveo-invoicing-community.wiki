@@ -7,7 +7,7 @@ The Faveo source code is managed on Github
 To Contribute to Agora Invoicing open source version, do read and follow below guidelines
 
 # Guides
-**Programming standards:** https://docs.google.com/document/d/1cPwRfkw5BMD9t0CLxDz-5wnPcpZGUjMT4ZR37CZn49U/
+**Programming standards:** https://github.com/ladybirdweb/agorainvoicing/wiki/Programming-Standards
 
 **Code of conduct:** https://github.com/ladybirdweb/agorainvoicing/blob/master/code_of_conduct.md
 
