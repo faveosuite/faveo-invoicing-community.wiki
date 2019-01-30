@@ -13,7 +13,7 @@ To Contribute to Agora Invoicing open source version, do read and follow below g
 
 **PHP code standards tools and their usage:** https://docs.google.com/document/d/1EfKx04t_wv_e5n8suZsM2MQHv5_ELDgGQ8HfmShCbXo/
 
-**PHP coding standards:** https://docs.google.com/document/d/1wgAa8QHWHQPAKdyqu3OzFui58iY2XT5dT_ZnfLK5rdE/
+**PHP IDE & Debugging for Laravel:** https://github.com/ladybirdweb/agorainvoicing/wiki/PHP-IDE-&-Debugging-for-Laravel
 
 
 # Core Development Discussion
