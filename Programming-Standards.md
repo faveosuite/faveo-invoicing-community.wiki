@@ -54,22 +54,19 @@ Search on Google about test driven development, read more about it.
 Use PHPunit, JUnit test, don't miss this at any cost, no matter how much time consuming it is.
 
 Testers will not test the code which doesn't have Unit test cases.
-<h2>Codeception - PHP</h2>
-Use Codeception wherever you can. Details <a href="https://codeception.com/for/laravel">https://codeception.com/for/laravel</a>
+<h2>Travis</h2>
+We use Travis for testing and deployment https://travis-ci.org/ 
 
-This is something currently we are not using but would like to test and use in the future
-<h2>PHP Stan</h2>
-Details: <a href="https://github.com/phpstan/phpstan">https://github.com/phpstan/phpstan</a>
-
-This is something currently we are not using but would like to test and use in the future
+<h2>Scrutinizer CI/</h2>
+We use Scrutinizer for all code reviewed https://scrutinizer-ci.com/ Every single line of code written has to be reviewed by another team members, no code should be committed and made part of release without review at any cost. It is duty of developer to get his code reviewed.
 <h2>Dusk Cases - Laravel</h2>
-Write Dusk cases in Laravel
+Write Dusk cases in Laravel for browser automation and testing
+
 <h2>Manual testing</h2>
 Manual testing to be done by tester after unit testing is complete. It's the duty of developer to get his code tested by tester
 <h2>Test cases</h2>
 Test cases to be written before starting development. Developer/testers needs to write these cases in consultation with each other
-<h2>Codacy</h2>
-We use Codacy for all code reviewed <a href="https://www.codacy.com/">https://www.codacy.com/</a> Every single line of code written has to be reviewed by another team members, no code should be committed and made part of release without review at any cost. It is duty of developer to get his code reviewed.
+
 <h2>PSR/Fig Standards for PHP</h2>
 Use PSR/FIG Standards
 <h2>HTML/CSS Standards</h2>
