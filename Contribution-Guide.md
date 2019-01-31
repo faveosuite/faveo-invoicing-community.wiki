@@ -17,6 +17,7 @@ To Contribute to Agora Invoicing open source version, do read and follow below g
 Discussion regarding bugs, new features, and implementation of existing features takes place in the Skype group.
 
 **Skype Group:** https://join.skype.com/SrIvZgWiFDEN
+
 **Slack Channel:** https://agorainvoicing.slack.com/
 
 # New Features
