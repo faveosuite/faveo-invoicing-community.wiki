@@ -57,7 +57,7 @@ Testers will not test the code which doesn't have Unit test cases.
 <h2>Travis</h2>
 We use Travis for testing and deployment https://travis-ci.org/ 
 
-<h2>Scrutinizer CI/</h2>
+<h2>Scrutinizer CI</h2>
 We use Scrutinizer for all code reviewed https://scrutinizer-ci.com/ Every single line of code written has to be reviewed by another team members, no code should be committed and made part of release without review at any cost. It is duty of developer to get his code reviewed.
 <h2>Dusk Cases - Laravel</h2>
 Write Dusk cases in Laravel for browser automation and testing
