@@ -59,3 +59,4 @@
 * [Download](https://github.com/ladybirdweb/agorainvoicing/wiki/Download)
 * [Latest Version](https://github.com/ladybirdweb/agorainvoicing/wiki/Latest-Version)
 * [Verify Product](https://github.com/ladybirdweb/agorainvoicing/wiki/Verify-Product)
+* [Renewal URL](https://github.com/ladybirdweb/agorainvoicing/wiki/product-renewal-url)
