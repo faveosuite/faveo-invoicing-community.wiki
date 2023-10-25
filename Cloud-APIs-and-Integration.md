@@ -774,3 +774,97 @@ The response format is JSON, containing the modified domain value associated wit
 - If no value is found, an empty string is returned in the response.
 
 ---
+
+Understood, since there is only one public route `/get-cloud-upgrade-cost` and the `getPaymentCalculation` is a private method within the controller, you should document only the public route. Private methods are not directly accessible via HTTP requests and do not require separate documentation. Here's the documentation for the public route:
+
+# Upgrade Cost Calculator API Documentation
+
+This API allows you to calculate the cost of upgrading a service plan based on the number of agents and other parameters.
+
+## Authentication
+
+This API does not require authentication.
+
+## Base URL
+
+- Base URL: `https://yourapi.com`
+
+## Calculate Upgrade Cost
+
+Calculate the cost of upgrading a service plan.
+
+- **URL:** `/get-cloud-upgrade-cost`
+- **Method:** POST
+
+### Request
+
+- **Headers:** None required.
+
+- **Request Body:**
+  - `plan` (integer, required): The ID of the new service plan.
+  - `agents` (integer, required): The number of agents for the new plan.
+  - `orderId` (integer, required): The order ID associated with the subscription.
+
+#### Example Request
+
+```http
+POST /get-cloud-upgrade-cost
+Content-Type: application/json
+
+{
+  "plan": 2,
+  "agents": 10,
+  "orderId": 123
+}
+```
+
+### Response
+
+#### Success Response (200 OK)
+
+The API will respond with a JSON object containing the following fields:
+
+- `priceoldplan` (string): The price for the old plan in the specified currency.
+- `pricenewplan` (string): The price for the new plan in the specified currency.
+- `price_to_be_paid` (string): The calculated price to be paid for the upgrade in the specified currency.
+- `discount` (string): Any applicable discount in the specified currency.
+- `priceperagent` (string): The price per agent in the specified currency.
+
+#### Example Response (200 OK)
+
+```json
+{
+  "priceoldplan": "$300.00",
+  "pricenewplan": "$500.00",
+  "price_to_be_paid": "$200.00",
+  "discount": "$0.00",
+  "priceperagent": "$50.00"
+}
+```
+
+In this response, all monetary values are presented in the specified currency and formatted using the `currencyFormat` function with `true` to indicate that it includes a currency symbol.
+
+```
+
+#### Error Response (500 Internal Server Error)
+
+- **Price To Be Paid** (string): 'NaN'
+- **Discount** (string): 'NaN'
+- **Currency** (string): 'NaN'
+
+#### Example Error Response (500 Internal Server Error)
+
+```json
+{
+  "price_to_be_paid": "NaN",
+  "discount": "NaN",
+  "currency": "NaN"
+}
+```
+
+## Error Handling
+
+- Common error codes: The API follows HTTP status codes for error handling.
+- Error response format: JSON format with error details.
+- Example error responses are provided in the response section.
+
