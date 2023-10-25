@@ -40,4 +40,4 @@ Content-Type: application/json
 }
 ```
 
-Note: The request data you see is the data Agora invoicing will be sending and will be expecting the response which is mentioned here and then the parent API [Create tenant](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#1-tenant-creation-api) will continue executing 
+Note: The request data you see is the data Agora invoicing will be sending and will be expecting the response from your cloud in the format which is mentioned here and then the parent API [Create tenant](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#1-tenant-creation-api) will continue executing 
