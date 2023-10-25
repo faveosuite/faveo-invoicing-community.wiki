@@ -656,7 +656,7 @@ Endpoint
 
 - **Domain Cloud Autofill**: `GET /api/domain`
 
-## Request Parameters
+Request Parameters
 
 This API does not require specific request parameters. It automatically generates a domain value based on the user's company name.
 
@@ -666,7 +666,7 @@ This API does not require specific request parameters. It automatically generate
 GET /api/domain
 ```
 
-### Response
+Response
 
 **Success Response**
 
@@ -903,7 +903,7 @@ Success Response (200 OK)
 
 - Describe the response format and the data returned upon successful agent alteration.
 
-#### Example Response (200 OK)
+Example Response (200 OK)
 
 ```json
 {
@@ -1165,7 +1165,7 @@ Success Response (200 OK)
 
 - Describe the response format and the calculated payment details.
 
-#### Example Response (200 OK)
+Example Response (200 OK)
 
 ```json
 {
