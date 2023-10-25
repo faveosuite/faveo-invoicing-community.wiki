@@ -1069,3 +1069,139 @@ Content-Type: application/json
   "error": "Invalid input data. Please check the request parameters."
 }
 ```
+
+Thank you for providing more details about the `currencyFormat` method. Here's an updated API documentation for the `processFormat` method, taking into account the behavior of the `currencyFormat` function:
+
+# Currency Format Processing API Documentation
+
+This API allows you to format a total price using the user's country-specific currency.
+
+## Authentication
+
+This API may require authentication and authorization. Please refer to the authentication documentation for details.
+
+## Base URL
+
+- Base URL: `https://yourapi.com`
+
+## Process Format
+
+Format a total price using the user's country-specific currency.
+
+- **URL:** `/processFormat`
+- **Method:** POST
+
+### Request
+
+- **Headers:** Authentication headers may be required.
+
+- **Request Parameters:**
+  - `totalPrice` (float, required): The total price value to be formatted.
+
+#### Example Request
+
+```http
+POST /processFormat
+Content-Type: application/json
+
+{
+  "totalPrice": 100.00
+}
+```
+
+### Response
+
+#### Success Response (200 OK)
+
+- Describe the response format and the formatted total price.
+
+#### Example Response (200 OK)
+
+```json
+{
+  "formatted_total_price": "₹100.00"
+}
+```
+
+#### Error Response (4xx or 5xx)
+
+- Describe the possible error responses and their meanings.
+
+#### Example Error Response (400 Bad Request)
+
+```json
+{
+  "error": "Invalid input data. Please check the request parameters."
+}
+```
+
+Here's the API documentation for the agent increase and decrease method:
+
+# Payment Calculation API Documentation
+
+This API allows you to calculate and display payment information for the specified number of agents.
+
+## Authentication
+
+This API may require authentication and authorization. Please refer to the authentication documentation for details.
+
+## Base URL
+
+- Base URL: `https://yourapi.com`
+
+## Calculate and Display Payment Information
+
+Calculate and display payment information for the specified number of agents.
+
+- **URL:** `/get-agent-inc-dec-cost`
+- **Method:** POST
+
+### Request
+
+- **Headers:** Authentication headers may be required.
+
+- **Request Parameters:**
+  - `number` (integer, required): The number of agents for the calculation.
+  - `oldAgents` (integer, required): The previous number of agents.
+  - `orderId` (integer, required): The order ID associated with the subscription.
+
+#### Example Request
+
+```http
+POST /get-agent-inc-dec-cost
+Content-Type: application/json
+
+{
+  "number": 10,
+  "oldAgents": 5,
+  "orderId": 123
+}
+```
+
+### Response
+
+#### Success Response (200 OK)
+
+- Describe the response format and the calculated payment details.
+
+#### Example Response (200 OK)
+
+```json
+{
+  "pricePerAgent": "$50.00",
+  "totalPrice": "$500.00",
+  "priceToPay": "$200.00"
+}
+```
+
+#### Error Response (4xx or 5xx)
+
+- Describe the possible error responses and their meanings.
+
+#### Example Error Response (400 Bad Request)
+
+```json
+{
+  "error": "Invalid input data. Please check the request parameters."
+}
+```
