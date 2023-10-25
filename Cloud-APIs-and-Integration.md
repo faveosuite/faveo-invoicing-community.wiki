@@ -1,11 +1,11 @@
 # 1. Tenant Creation API
 
-Endpoint
+**Endpoint**
 
 - **URL:** `/create/tenant`
 - **Method:** POST
 
-Description
+**Description**
 
 This API endpoint allows you to create a new tenant for a cloud-based service. Tenants are typically used in a multi-tenant system to provide isolated environments for different users or organizations.
 
