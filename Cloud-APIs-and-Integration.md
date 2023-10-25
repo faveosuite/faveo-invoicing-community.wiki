@@ -792,9 +792,12 @@ Request
 - **Headers:** None required.
 
 - **Request Body:**
-  - `plan` (integer, required): The ID of the new service plan.
-  - `agents` (integer, required): The number of agents for the new plan.
-  - `orderId` (integer, required): The order ID associated with the subscription.
+
+| Request Parameter | Type     | Description                                  |
+|-------------------|----------|----------------------------------------------|
+| plan              | integer  | The ID of the new service plan.             |
+| agents            | integer  | The number of agents for the new plan.     |
+| orderId           | integer  | The order ID associated with the subscription.|
 
 Example Request
 
@@ -886,10 +889,13 @@ Request
 - **Headers:** Authentication headers may be required.
 
 - **Request Body:**
-  - `newAgents` (integer, required): The number of new agents for the alteration.
-  - `orderId` (integer, required): The order ID associated with the subscription.
-  - `product_id` (integer, required): The product ID associated with the subscription.
-  - Other required parameters for the specific action.
+
+| Request Parameter | Type     | Description                                  |
+|-------------------|----------|----------------------------------------------|
+| newAgents         | integer  | The number of new agents for the alteration.|
+| orderId           | integer  | The order ID associated with the subscription.|
+| product_id        | integer  | The product ID associated with the subscription.|
+| Other parameters  | Varies   | Other required parameters for the specific action.|
 
 Example Request
 
@@ -958,9 +964,12 @@ Request
 - **Headers:** Authentication headers may be required.
 
 - **Request Parameters:**
-  - `id` (integer, required): The ID of the new service plan.
-  - `agents` (integer, required): The number of agents for the new plan.
-  - `orderId` (integer, required): The order ID associated with the subscription.
+
+| Request Parameter | Type     | Description                                  |
+|-------------------|----------|----------------------------------------------|
+| id                | integer  | The ID of the new service plan.             |
+| agents            | integer  | The number of agents for the new plan.     |
+| orderId           | integer  | The order ID associated with the subscription.|
 
 Example Request
 
@@ -1023,8 +1032,11 @@ Request
 - **Headers:** Authentication headers may be required.
 
 - **Request Body:**
-  - `amount` (float, required): The numeric value to be formatted.
-  - `currency` (string, required): The currency code or symbol for formatting.
+
+| Request Parameter | Type     | Description                                  |
+|-------------------|----------|----------------------------------------------|
+| amount            | float    | The numeric value to be formatted.          |
+| currency          | string   | The currency code or symbol for formatting.|
 
 Example Request
 
