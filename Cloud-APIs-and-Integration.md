@@ -90,6 +90,7 @@ Notes
 - The 'domain' parameter must follow a specific regex pattern.
 - Successful requests will return a status of "success" and a corresponding message.
 - Error responses include various status codes and descriptive error messages.
+- This is the final response now an API is called within the code also which for the cloud architecture if you finish creating a cloud architecture we would suggest following this API structure for the API that will be present on the cloud 
 
 Creating a complete API documentation from a code snippet is a comprehensive task, and it typically involves providing information on endpoints, request parameters, response structures, authentication, and example requests and responses. Below, I'll provide a simplified outline for an API documentation based on the code you provided:
 
