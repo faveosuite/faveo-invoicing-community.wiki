@@ -939,4 +939,67 @@ Content-Type: application/json
   "error": "Invalid input data. Please check the request parameters."
 }
 ```
+-----
 
+Here's the API documentation for the `upgradeDowngradeCloud` method:
+
+# Upgrade/Downgrade Cloud Service API Documentation
+
+This API allows you to initiate an upgrade or downgrade of a cloud service plan, providing details about the payment calculations.
+
+## Authentication
+
+This API may require authentication and authorization. Please refer to the authentication documentation for details.
+
+## Base URL
+
+- Base URL: `https://yourapi.com`
+
+## Upgrade/Downgrade Cloud Service
+
+Initiate an upgrade or downgrade of a cloud service plan.
+
+- **URL:** `/upgradeDowngradeCloud`
+- **Method:** POST
+
+### Request
+
+- **Headers:** Authentication headers may be required.
+
+- **Request Parameters:**
+  - `id` (integer, required): The ID of the new service plan.
+  - `agents` (integer, required): The number of agents for the new plan.
+  - `orderId` (integer, required): The order ID associated with the subscription.
+
+#### Example Request
+
+```http
+POST /upgradeDowngradeCloud?id=3&agents=15&orderId=123
+Content-Type: application/json
+```
+
+### Response
+
+#### Success Response (200 OK)
+
+- Describe the response format and the data returned upon a successful upgrade/downgrade initiation.
+
+#### Example Response (200 OK)
+
+```json
+{
+  "redirectTo": "https://yourapi.com/checkout"
+}
+```
+
+#### Error Response (4xx or 5xx)
+
+- Describe the possible error responses and their meanings.
+
+#### Example Error Response (400 Bad Request)
+
+```json
+{
+  "error": "Invalid input data. Please check the request parameters."
+}
+```
