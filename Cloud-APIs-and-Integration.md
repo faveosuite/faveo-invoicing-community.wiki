@@ -868,3 +868,75 @@ In this response, all monetary values are presented in the specified currency an
 - Error response format: JSON format with error details.
 - Example error responses are provided in the response section.
 
+----
+
+Great! Let's expand the API documentation to include the `agentAlteration` method. Here's the updated documentation:
+
+# Agent Alteration API Documentation
+
+This API allows you to perform agent-related alterations in the cloud service.
+
+## Authentication
+
+This API may require authentication and authorization. Please refer to the authentication documentation for details.
+
+## Base URL
+
+- Base URL: `https://yourapi.com`
+
+## Agent Alteration
+
+Perform agent-related alterations in the cloud service.
+
+- **URL:** `/changeAgents`
+- **Method:** POST
+
+### Request
+
+- **Headers:** Authentication headers may be required.
+
+- **Request Body:**
+  - `newAgents` (integer, required): The number of new agents for the alteration.
+  - `orderId` (integer, required): The order ID associated with the subscription.
+  - `product_id` (integer, required): The product ID associated with the subscription.
+  - Other required parameters for the specific action.
+
+#### Example Request
+
+```http
+POST /changeAgents
+Content-Type: application/json
+
+{
+  "newAgents": 10,
+  "orderId": 123,
+  "product_id": 456
+}
+```
+
+### Response
+
+#### Success Response (200 OK)
+
+- Describe the response format and the data returned upon successful agent alteration.
+
+#### Example Response (200 OK)
+
+```json
+{
+  "invoice_url": "https://yourapi.com/paynow/789"
+}
+```
+
+#### Error Response (4xx or 5xx)
+
+- Describe the possible error responses and their meanings.
+
+#### Example Error Response (400 Bad Request)
+
+```json
+{
+  "error": "Invalid input data. Please check the request parameters."
+}
+```
+
