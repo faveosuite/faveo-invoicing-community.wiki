@@ -390,7 +390,7 @@ Notes
 
 - The `Get Tenants` API retrieves tenant data, subject to proper authentication and admin privileges.
 - This API returns tenant data in a structured JSON format, including information on tenants, their orders, deletion dates, domains, and database details.
-- This is the final response now an API is called within the code also which for the cloud architecture if you finish creating a cloud architecture we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90List-tenant-details)
+- This is the final response now an API is called within the code also which for the cloud architecture if you finish creating a cloud architecture we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90List-tenant-details) here some extra info is appeneded to the collection from agora itself like order, Deletion day etc..
 
 ---
 
@@ -485,6 +485,7 @@ Notes
 - This API returns a success message upon successful tenant deletion and provides error messages for various error scenarios.
 - It supports an optional `orderId` parameter for deleting associated orders.
 - Proper authentication and authorization are required to access this endpoint.
+- - This is the final response now an API is called within the code also which for the cloud architecture if you finish deleting a cloud tenant we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90-Delete-Cloud)
 
 ---
 
