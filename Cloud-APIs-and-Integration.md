@@ -1003,3 +1003,69 @@ Content-Type: application/json
   "error": "Invalid input data. Please check the request parameters."
 }
 ```
+Here's the API documentation for the `formatCurrency` method:
+
+# Currency Formatting API Documentation
+
+This API allows you to format a given amount in the specified currency.
+
+## Authentication
+
+This API may require authentication and authorization. Please refer to the authentication documentation for details.
+
+## Base URL
+
+- Base URL: `https://yourapi.com`
+
+## Format Currency
+
+Format a given amount in the specified currency.
+
+- **URL:** `/format-currency`
+- **Method:** POST
+
+### Request
+
+- **Headers:** Authentication headers may be required.
+
+- **Request Body:**
+  - `amount` (float, required): The numeric value to be formatted.
+  - `currency` (string, required): The currency code or symbol for formatting.
+
+#### Example Request
+
+```http
+POST /format-currency
+Content-Type: application/json
+
+{
+  "amount": 100.00,
+  "currency": "USD"
+}
+```
+
+### Response
+
+#### Success Response (200 OK)
+
+- Describe the response format and the formatted value of the amount.
+
+#### Example Response (200 OK)
+
+```json
+{
+  "formatted_value": "$100.00"
+}
+```
+
+#### Error Response (4xx or 5xx)
+
+- Describe the possible error responses and their meanings.
+
+#### Example Error Response (400 Bad Request)
+
+```json
+{
+  "error": "Invalid input data. Please check the request parameters."
+}
+```
