@@ -101,21 +101,21 @@ Creating a complete API documentation from a code snippet is a comprehensive tas
 
 The Change Domain API allows you to change the domain within a multi-tenant application. This API performs domain validation, interacts with a remote service, and handles responses accordingly.
 
-## Base URL
+Base URL
 
 `https://api.example.com`
 
-## Endpoint
+Endpoint
 
 - **Change Domain**: `POST /change/domain`
 
-## Request
+Request
 
-### Headers
+Headers
 
 - `Content-Type`: `application/json`
 
-### Request Parameters
+Request Parameters
 
 | Parameter      | Type   | Description                                            |
 | -------------- | ------ | ------------------------------------------------------ |
@@ -124,7 +124,7 @@ The Change Domain API allows you to change the domain within a multi-tenant appl
 | `lic_code`      | string | License code for the operation.                      |
 | `product_id`    | integer | Product ID for the operation.                        |
 
-### Example Request
+Example Request
 
 ```json
 POST /change/domain
@@ -137,9 +137,9 @@ POST /change/domain
 }
 ```
 
-## Response
+Response
 
-### Success Response
+Success Response
 
 - **HTTP Status Code**: 200 OK
 
@@ -149,7 +149,7 @@ POST /change/domain
 }
 ```
 
-### Error Responses
+Error Responses
 
 - **HTTP Status Code**: 400 Bad Request
 
@@ -178,46 +178,44 @@ POST /change/domain
 }
 ```
 
-## Authentication
+Authentication
 
 This API requires authentication using API keys or tokens. Ensure you include the authentication credentials in the request headers.
 
-### Example Authentication Header
+Example Authentication Header
 
 - `Authorization`: `Bearer YourAccessToken`
 
-## Error Handling
+Error Handling
 
 In case of an error, the API will return an error response with a corresponding HTTP status code and a JSON response object containing an error message.
 
-## Rate Limiting
+Rate Limiting
 
 This API has rate limiting in place. Ensure you stay within the defined rate limits to avoid being temporarily blocked from making requests.
 
-## Notes
+Notes
 
 - The API communicates with a remote service to change the domain. The remote service is responsible for processing the request and returning a response.
 
 ---
-Certainly, here's the API documentation specifically for the `View Tenant` endpoint:
 
----
 
 #View Tenant
 
 The `View Tenant` API allows you to retrieve a list of tenant data, subject to proper cloud configuration and authorization.
 
-## Base URL
+Base URL
 
 `https://api.example.com`
 
-## Endpoint
+Endpoint
 
 - **View Tenant**: `GET /view/tenant`
 
-## Request
+Request
 
-### Headers
+Headers
 
 - `Authorization`: `Bearer YourAccessToken` (Authentication is required)
 
@@ -264,23 +262,23 @@ The `View Tenant` API allows you to retrieve a list of tenant data, subject to p
 }
 ```
 
-### Authentication
+Authentication
 
 The `View Tenant` endpoint requires authentication using API keys or tokens. Ensure you include the authentication credentials in the request headers.
 
-#### Example Authentication Header
+Example Authentication Header
 
 - `Authorization`: `Bearer YourAccessToken`
 
-## Error Handling
+Error Handling
 
 In case of an error, the API returns structured error responses with corresponding HTTP status codes and JSON response objects containing error messages.
 
-## Rate Limiting
+Rate Limiting
 
 This API has rate limiting in place. Ensure you stay within the defined rate limits to avoid being temporarily blocked from making requests.
 
-## Notes
+Notes
 
 - The `View Tenant` API retrieves tenant data, subject to proper cloud configuration and authorization.
 - This API returns tenant data in a structured JSON format when accessed with valid authentication.
@@ -296,21 +294,21 @@ Certainly, I'll provide you with an API documentation template for the "Get Tena
  
 The `Get Tenants` API allows you to retrieve a list of tenants with various information such as order details, deletion dates, and more. Access to this endpoint is restricted to users with admin privileges.
 
-## Base URL
+Base URL
 
 `https://api.example.com`
 
-## Endpoint
+Endpoint
 
 - **Get Tenants**: `GET /get-tenants`
 
-## Request
+Request
 
-### Headers
+Headers
 
 - `Authorization`: `Bearer YourAccessToken` (Authentication is required)
 
-### Response
+Response
 
 **Success Response**
 
@@ -369,51 +367,49 @@ The `Get Tenants` API allows you to retrieve a list of tenants with various info
 }
 ```
 
-### Authentication
+Authentication
 
 The `Get Tenants` endpoint requires authentication using API keys or tokens. Ensure you include the authentication credentials in the request headers.
 
-#### Example Authentication Header
+Example Authentication Header
 
 - `Authorization`: `Bearer YourAccessToken`
 
-## Error Handling
+Error Handling
 
 In case of an error, the API returns structured error responses with corresponding HTTP status codes and JSON response objects containing error messages.
 
-## Rate Limiting
+Rate Limiting
 
 This API has rate limiting in place. Ensure you stay within the defined rate limits to avoid being temporarily blocked from making requests.
 
-## Notes
+Notes
 
 - The `Get Tenants` API retrieves tenant data, subject to proper authentication and admin privileges.
 - This API returns tenant data in a structured JSON format, including information on tenants, their orders, deletion dates, domains, and database details.
 
 ---
-Certainly, here's an API documentation template for the "Delete Tenant" endpoint based on the code you provided. This documentation outlines the details of this specific API endpoint:
 
----
 
 # Delete Tenant
 
 The `Delete Tenant` API allows you to delete a tenant within your application. This endpoint performs tenant deletion, as well as additional cleanup and related actions.
 
-## Base URL
+Base URL
 
 `https://api.example.com`
 
-## Endpoint
+Endpoint
 
 - **Delete Tenant**: `DELETE /delete-tenant`
 
-## Request
+Request
 
-### Headers
+Headers
 
 - `Authorization`: `Bearer YourAccessToken` (Authentication is required)
 
-### Request Parameters
+Request Parameters
 
 | Parameter | Type   | Description                                |
 | --------- | ------ | ------------------------------------------ |
@@ -426,7 +422,7 @@ The `Delete Tenant` API allows you to delete a tenant within your application. T
 DELETE /delete-tenant?id=1&orderId=123
 ```
 
-### Response
+Response
 
 **Success Response**
 
@@ -467,19 +463,19 @@ DELETE /delete-tenant?id=1&orderId=123
 }
 ```
 
-### Authentication
+Authentication
 
 The `Delete Tenant` endpoint requires authentication using API keys or tokens. Ensure you include the authentication credentials in the request headers.
 
-#### Example Authentication Header
+Example Authentication Header
 
 - `Authorization`: `Bearer YourAccessToken`
 
-## Error Handling
+Error Handling
 
 In case of an error, the API returns structured error responses with corresponding HTTP status codes and JSON response objects containing error messages.
 
-## Notes
+Notes
 
 - The `Delete Tenant` API performs tenant deletion and related cleanup actions, such as deleting associated cron jobs and records.
 - This API returns a success message upon successful tenant deletion and provides error messages for various error scenarios.
@@ -487,23 +483,21 @@ In case of an error, the API returns structured error responses with correspondi
 - Proper authentication and authorization are required to access this endpoint.
 
 ---
-Here's an API documentation template for the "Delete Cloud Instance for Client" endpoint based on the code you provided. This documentation outlines the details of this specific API endpoint:
 
----
 
 # Delete Cloud Instance for Client
 
 The `Delete Cloud Instance for Client` API allows you to delete a cloud instance for a client based on an order number and a flag indicating whether the deletion should be performed.
 
-## Base URL
+Base URL
 
 `https://api.example.com`
 
-## Endpoint
+Endpoint
 
 - **Delete Cloud Instance for Client**: `GET /delete/domain/{orderNumber}/{isDelete}`
 
-## Request Parameters
+Request Parameters
 
 | Parameter    | Type   | Description                                      |
 | ------------ | ------ | ------------------------------------------------ |
@@ -516,7 +510,7 @@ The `Delete Cloud Instance for Client` API allows you to delete a cloud instance
 GET /delete/domain/ORD-001/1
 ```
 
-### Response
+Response
 
 **Success Response**
 
@@ -557,15 +551,15 @@ GET /delete/domain/ORD-001/1
 }
 ```
 
-### Authentication
+Authentication
 
 The `Delete Cloud Instance for Client` API requires proper authentication. The user making the request must be authenticated and authorized to perform this action.
 
-### Response Format
+Response Format
 
 The response format is JSON, containing a message to indicate the result of the deletion or an error message if something goes wrong.
 
-## Notes
+Notes
 
 - The `Delete Cloud Instance for Client` API deletes a cloud instance based on an order number and a deletion flag.
 - Proper authentication and authorization are required to access this endpoint.
@@ -573,23 +567,20 @@ The response format is JSON, containing a message to indicate the result of the 
 
 ---
 
-Here's an API documentation template for the "Enable Cloud" endpoint based on the code you provided. This documentation outlines the details of this specific API endpoint:
-
----
 
 # Enable Cloud
 
 The `Enable Cloud` API allows you to enable or disable cloud functionality within your application. This API updates a configuration setting that controls the availability of cloud functionality.
 
-## Base URL
+Base URL
 
 `https://api.example.com`
 
-## Endpoint
+Endpoint
 
 - **Enable Cloud**: `POST /enable/cloud`
 
-## Request Parameters
+Request Parameters
 
 | Parameter | Type   | Description                                      |
 | --------- | ------ | ------------------------------------------ |
@@ -604,7 +595,7 @@ POST /enable/cloud
 }
 ```
 
-### Response
+Response
 
 **Success Response**
 
@@ -636,15 +627,15 @@ POST /enable/cloud
 }
 ```
 
-### Authentication
+Authentication
 
 The `Enable Cloud` API may require proper authentication based on your application's requirements. The user making the request should have the necessary privileges to update cloud functionality.
 
-### Response Format
+Response Format
 
 The response format is JSON, containing a message to indicate the result of the cloud functionality update or an error message if something goes wrong.
 
-## Notes
+Notes
 
 - The `Enable Cloud` API updates a configuration setting to enable or disable cloud functionality based on the provided `debug` flag.
 - Proper authentication and authorization may be required to access this endpoint.
@@ -652,19 +643,16 @@ The response format is JSON, containing a message to indicate the result of the 
 
 ---
 
-Here's an API documentation template for the "Domain Cloud Autofill" endpoint based on the code you provided. This documentation outlines the details of this specific API endpoint:
-
----
 
 # Domain Cloud Autofill
 
 The `Domain Cloud Autofill` API provides a domain value for cloud services based on the user's company name. It generates a modified company name that can be used as part of a domain.
 
-## Base URL
+Base URL
 
 `https://api.example.com`
 
-## Endpoint
+Endpoint
 
 - **Domain Cloud Autofill**: `GET /api/domain`
 
@@ -690,15 +678,15 @@ GET /api/domain
 }
 ```
 
-### Authentication
+Authentication
 
 The `Domain Cloud Autofill` API may require proper authentication based on your application's requirements. Ensure that the user making the request is authenticated.
 
-### Response Format
+Response Format
 
 The response format is JSON, containing a modified company name that can be used as part of a domain.
 
-## Notes
+Notes
 
 - The `Domain Cloud Autofill` API generates a domain value based on the user's company name.
 - It removes spaces from the company name and converts uppercase letters to lowercase.
@@ -706,23 +694,20 @@ The response format is JSON, containing a modified company name that can be used
 
 ---
 
-Here's an API documentation template for the "Order Domain Cloud Autofill" endpoint based on the code you provided. This documentation outlines the details of this specific API endpoint:
-
----
 
 # Order Domain Cloud Autofill
 
 The `Order Domain Cloud Autofill` API provides a domain value for cloud services based on the provided order ID. It retrieves the modified domain value associated with the specified order.
 
-## Base URL
+Base URL
 
 `https://api.example.com`
 
-## Endpoint
+Endpoint
 
 - **Order Domain Cloud Autofill**: `POST /api/takeCloudDomain`
 
-## Request Parameters
+Request Parameters
 
 | Parameter  | Type   | Description                                      |
 | ---------- | ------ | ------------------------------------------ |
@@ -737,7 +722,7 @@ POST /api/takeCloudDomain
 }
 ```
 
-### Response
+Response
 
 **Success Response**
 
@@ -759,15 +744,15 @@ POST /api/takeCloudDomain
 }
 ```
 
-### Authentication
+Authentication
 
 The `Order Domain Cloud Autofill` API may require proper authentication based on your application's requirements. Ensure that the user making the request is authenticated.
 
-### Response Format
+Response Format
 
 The response format is JSON, containing the modified domain value associated with the specified order. If no value is found, an empty string is returned.
 
-## Notes
+Notes
 
 - The `Order Domain Cloud Autofill` API retrieves the modified domain value associated with the specified order ID.
 - It returns the modified domain value as a response in JSON format.
@@ -775,28 +760,27 @@ The response format is JSON, containing the modified domain value associated wit
 
 ---
 
-Understood, since there is only one public route `/get-cloud-upgrade-cost` and the `getPaymentCalculation` is a private method within the controller, you should document only the public route. Private methods are not directly accessible via HTTP requests and do not require separate documentation. Here's the documentation for the public route:
 
 # Upgrade Cost Calculator API Documentation
 
 This API allows you to calculate the cost of upgrading a service plan based on the number of agents and other parameters.
 
-## Authentication
+Authentication
 
 This API does not require authentication.
 
-## Base URL
+Base URL
 
 - Base URL: `https://yourapi.com`
 
-## Calculate Upgrade Cost
+Calculate Upgrade Cost
 
 Calculate the cost of upgrading a service plan.
 
 - **URL:** `/get-cloud-upgrade-cost`
 - **Method:** POST
 
-### Request
+Request
 
 - **Headers:** None required.
 
@@ -805,7 +789,7 @@ Calculate the cost of upgrading a service plan.
   - `agents` (integer, required): The number of agents for the new plan.
   - `orderId` (integer, required): The order ID associated with the subscription.
 
-#### Example Request
+Example Request
 
 ```http
 POST /get-cloud-upgrade-cost
@@ -818,9 +802,9 @@ Content-Type: application/json
 }
 ```
 
-### Response
+Response
 
-#### Success Response (200 OK)
+Success Response (200 OK)
 
 The API will respond with a JSON object containing the following fields:
 
@@ -830,7 +814,7 @@ The API will respond with a JSON object containing the following fields:
 - `discount` (string): Any applicable discount in the specified currency.
 - `priceperagent` (string): The price per agent in the specified currency.
 
-#### Example Response (200 OK)
+Example Response (200 OK)
 
 ```json
 {
@@ -846,13 +830,13 @@ In this response, all monetary values are presented in the specified currency an
 
 ```
 
-#### Error Response (500 Internal Server Error)
+Error Response (500 Internal Server Error)
 
 - **Price To Be Paid** (string): 'NaN'
 - **Discount** (string): 'NaN'
 - **Currency** (string): 'NaN'
 
-#### Example Error Response (500 Internal Server Error)
+Example Error Response (500 Internal Server Error)
 
 ```json
 {
@@ -862,36 +846,35 @@ In this response, all monetary values are presented in the specified currency an
 }
 ```
 
-## Error Handling
+Error Handling
 
 - Common error codes: The API follows HTTP status codes for error handling.
 - Error response format: JSON format with error details.
 - Example error responses are provided in the response section.
 
-----
+---
 
-Great! Let's expand the API documentation to include the `agentAlteration` method. Here's the updated documentation:
 
 # Agent Alteration API Documentation
 
 This API allows you to perform agent-related alterations in the cloud service.
 
-## Authentication
+Authentication
 
 This API may require authentication and authorization. Please refer to the authentication documentation for details.
 
-## Base URL
+Base URL
 
 - Base URL: `https://yourapi.com`
 
-## Agent Alteration
+Agent Alteration
 
 Perform agent-related alterations in the cloud service.
 
 - **URL:** `/changeAgents`
 - **Method:** POST
 
-### Request
+Request
 
 - **Headers:** Authentication headers may be required.
 
@@ -901,7 +884,7 @@ Perform agent-related alterations in the cloud service.
   - `product_id` (integer, required): The product ID associated with the subscription.
   - Other required parameters for the specific action.
 
-#### Example Request
+Example Request
 
 ```http
 POST /changeAgents
@@ -914,9 +897,9 @@ Content-Type: application/json
 }
 ```
 
-### Response
+Response
 
-#### Success Response (200 OK)
+Success Response (200 OK)
 
 - Describe the response format and the data returned upon successful agent alteration.
 
@@ -928,41 +911,40 @@ Content-Type: application/json
 }
 ```
 
-#### Error Response (4xx or 5xx)
+Error Response (4xx or 5xx)
 
 - Describe the possible error responses and their meanings.
 
-#### Example Error Response (400 Bad Request)
+Example Error Response (400 Bad Request)
 
 ```json
 {
   "error": "Invalid input data. Please check the request parameters."
 }
 ```
------
+----
 
-Here's the API documentation for the `upgradeDowngradeCloud` method:
 
 # Upgrade/Downgrade Cloud Service API Documentation
 
 This API allows you to initiate an upgrade or downgrade of a cloud service plan, providing details about the payment calculations.
 
-## Authentication
+Authentication
 
 This API may require authentication and authorization. Please refer to the authentication documentation for details.
 
-## Base URL
+Base URL
 
 - Base URL: `https://yourapi.com`
 
-## Upgrade/Downgrade Cloud Service
+Upgrade/Downgrade Cloud Service
 
 Initiate an upgrade or downgrade of a cloud service plan.
 
 - **URL:** `/upgradeDowngradeCloud`
 - **Method:** POST
 
-### Request
+Request
 
 - **Headers:** Authentication headers may be required.
 
@@ -971,20 +953,20 @@ Initiate an upgrade or downgrade of a cloud service plan.
   - `agents` (integer, required): The number of agents for the new plan.
   - `orderId` (integer, required): The order ID associated with the subscription.
 
-#### Example Request
+Example Request
 
 ```http
 POST /upgradeDowngradeCloud?id=3&agents=15&orderId=123
 Content-Type: application/json
 ```
 
-### Response
+Response
 
-#### Success Response (200 OK)
+Success Response (200 OK)
 
 - Describe the response format and the data returned upon a successful upgrade/downgrade initiation.
 
-#### Example Response (200 OK)
+Example Response (200 OK)
 
 ```json
 {
@@ -992,39 +974,40 @@ Content-Type: application/json
 }
 ```
 
-#### Error Response (4xx or 5xx)
+Error Response (4xx or 5xx)
 
 - Describe the possible error responses and their meanings.
 
-#### Example Error Response (400 Bad Request)
+Example Error Response (400 Bad Request)
 
 ```json
 {
   "error": "Invalid input data. Please check the request parameters."
 }
 ```
-Here's the API documentation for the `formatCurrency` method:
+---
+
 
 # Currency Formatting API Documentation
 
 This API allows you to format a given amount in the specified currency.
 
-## Authentication
+Authentication
 
 This API may require authentication and authorization. Please refer to the authentication documentation for details.
 
-## Base URL
+Base URL
 
 - Base URL: `https://yourapi.com`
 
-## Format Currency
+Format Currency
 
 Format a given amount in the specified currency.
 
 - **URL:** `/format-currency`
 - **Method:** POST
 
-### Request
+Request
 
 - **Headers:** Authentication headers may be required.
 
@@ -1032,7 +1015,7 @@ Format a given amount in the specified currency.
   - `amount` (float, required): The numeric value to be formatted.
   - `currency` (string, required): The currency code or symbol for formatting.
 
-#### Example Request
+Example Request
 
 ```http
 POST /format-currency
@@ -1044,13 +1027,13 @@ Content-Type: application/json
 }
 ```
 
-### Response
+Response
 
-#### Success Response (200 OK)
+Success Response (200 OK)
 
 - Describe the response format and the formatted value of the amount.
 
-#### Example Response (200 OK)
+Example Response (200 OK)
 
 ```json
 {
@@ -1058,47 +1041,46 @@ Content-Type: application/json
 }
 ```
 
-#### Error Response (4xx or 5xx)
+Error Response (4xx or 5xx)
 
 - Describe the possible error responses and their meanings.
 
-#### Example Error Response (400 Bad Request)
+Example Error Response (400 Bad Request)
 
 ```json
 {
   "error": "Invalid input data. Please check the request parameters."
 }
 ```
-
-Thank you for providing more details about the `currencyFormat` method. Here's an updated API documentation for the `processFormat` method, taking into account the behavior of the `currencyFormat` function:
+---
 
 # Currency Format Processing API Documentation
 
 This API allows you to format a total price using the user's country-specific currency.
 
-## Authentication
+Authentication
 
 This API may require authentication and authorization. Please refer to the authentication documentation for details.
 
-## Base URL
+Base URL
 
 - Base URL: `https://yourapi.com`
 
-## Process Format
+Process Format
 
 Format a total price using the user's country-specific currency.
 
 - **URL:** `/processFormat`
 - **Method:** POST
 
-### Request
+Request
 
 - **Headers:** Authentication headers may be required.
 
 - **Request Parameters:**
   - `totalPrice` (float, required): The total price value to be formatted.
 
-#### Example Request
+Example Request
 
 ```http
 POST /processFormat
@@ -1109,13 +1091,13 @@ Content-Type: application/json
 }
 ```
 
-### Response
+Response
 
-#### Success Response (200 OK)
+Success Response (200 OK)
 
 - Describe the response format and the formatted total price.
 
-#### Example Response (200 OK)
+Example Response (200 OK)
 
 ```json
 {
@@ -1123,40 +1105,39 @@ Content-Type: application/json
 }
 ```
 
-#### Error Response (4xx or 5xx)
+Error Response (4xx or 5xx)
 
 - Describe the possible error responses and their meanings.
 
-#### Example Error Response (400 Bad Request)
+Example Error Response (400 Bad Request)
 
 ```json
 {
   "error": "Invalid input data. Please check the request parameters."
 }
 ```
-
-Here's the API documentation for the agent increase and decrease method:
+---
 
 # Payment Calculation API Documentation
 
 This API allows you to calculate and display payment information for the specified number of agents.
 
-## Authentication
+Authentication
 
 This API may require authentication and authorization. Please refer to the authentication documentation for details.
 
-## Base URL
+Base URL
 
 - Base URL: `https://yourapi.com`
 
-## Calculate and Display Payment Information
+Calculate and Display Payment Information
 
 Calculate and display payment information for the specified number of agents.
 
 - **URL:** `/get-agent-inc-dec-cost`
 - **Method:** POST
 
-### Request
+Request
 
 - **Headers:** Authentication headers may be required.
 
@@ -1165,7 +1146,7 @@ Calculate and display payment information for the specified number of agents.
   - `oldAgents` (integer, required): The previous number of agents.
   - `orderId` (integer, required): The order ID associated with the subscription.
 
-#### Example Request
+Example Request
 
 ```http
 POST /get-agent-inc-dec-cost
@@ -1178,9 +1159,9 @@ Content-Type: application/json
 }
 ```
 
-### Response
+Response
 
-#### Success Response (200 OK)
+Success Response (200 OK)
 
 - Describe the response format and the calculated payment details.
 
@@ -1194,46 +1175,46 @@ Content-Type: application/json
 }
 ```
 
-#### Error Response (4xx or 5xx)
+Error Response (4xx or 5xx)
 
 - Describe the possible error responses and their meanings.
 
-#### Example Error Response (400 Bad Request)
+Example Error Response (400 Bad Request)
 
 ```json
 {
   "error": "Invalid input data. Please check the request parameters."
 }
 ```
-Here's the API documentation for the `updateSession` method:
+---
 
 # Update User Session API Documentation
 
 This API allows users to update their session settings.
 
-## Authentication
+Authentication
 
 This API may require authentication and authorization. Please refer to the authentication documentation for details.
 
-## Base URL
+Base URL
 
 - Base URL: `https://yourapi.com`
 
-## Update User Session
+Update User Session
 
 Update the user's session settings.
 
 - **URL:** `/update-session`
 - **Method:** POST
 
-### Request
+Request
 
 - **Headers:** Authentication headers may be required.
 
 - **Request Parameters:**
   - `isChecked` (boolean, optional): Indicates whether the user wants to update their session settings. If present, the value should be 'true' or 'false'.
 
-#### Example Request
+Example Request
 
 ```http
 POST /update-session
@@ -1244,13 +1225,13 @@ Content-Type: application/json
 }
 ```
 
-### Response
+Response
 
-#### Success Response (200 OK)
+Success Response (200 OK)
 
 - Describe the response format and the success message.
 
-#### Example Response (200 OK)
+Example Response (200 OK)
 
 ```json
 {
@@ -1258,14 +1239,15 @@ Content-Type: application/json
 }
 ```
 
-#### Error Response (4xx or 5xx)
+Error Response (4xx or 5xx)
 
 - Describe the possible error responses and their meanings.
 
-#### Example Error Response (400 Bad Request)
+Example Error Response (400 Bad Request)
 
 ```json
 {
   "error": "Invalid input data. Please check the request parameters."
 }
 ```
+---
