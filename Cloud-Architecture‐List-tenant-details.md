@@ -1,4 +1,4 @@
-### 2. List Tenants
+### List Tenants
 
 - **Endpoint**: `/tenants`
 - **Method**: `GET`
@@ -36,4 +36,4 @@ GET /tenants?app_key=YOUR_THIRD_PARTY_APP_KEY
 }
 ```
 
-Note: The request data you see is the data Agora invoicing will be sending and will be expecting the response from your cloud in the format which is mentioned here and then the parent API [Get Tenants](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#1-tenant-creation-api) will continue executing
+Note: The request data you see is the data Agora invoicing will be sending and will be expecting the response from your cloud in the format which is mentioned here and then the parent API [Get Tenants](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#3-view-tenant) and [view Tenant](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#3-view-tenant) will continue executing
