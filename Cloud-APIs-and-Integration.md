@@ -1065,7 +1065,74 @@ Example Error Response (400 Bad Request)
 ```
 ---
 
-# 14. Currency Format Processing API Documentation
+# 14. Currency Formatting API Documentation
+
+This API allows you to format a given amount in the specified currency.
+
+Authentication
+
+This API may require authentication and authorization. Please refer to the authentication documentation for details.
+
+Base URL
+
+- Base URL: `https://yourapi.com`
+
+Format Currency
+
+Format a given amount in the specified currency.
+
+- **URL:** `/format-currency`
+- **Method:** POST
+
+Request
+
+| Headers         | Content-Type: application/json |
+| --------------- | ----------------------------- |
+| Request Body    |                            |
+| - `amount`      | (float, required)            |
+| - `currency`    | (string, required)           |
+
+Example Request
+
+```https
+POST /format-currency
+Content-Type: application/json
+
+{
+  "amount": 100.00,
+  "currency": "USD"
+}
+```
+
+Response
+
+Success Response (200 OK)
+
+- Describe the response format and the formatted value of the amount.
+
+Example Response (200 OK)
+
+```json
+{
+  "formatted_value": "$100.00"
+}
+```
+
+Error Response (4xx or 5xx)
+
+- Describe the possible error responses and their meanings.
+
+Example Error Response (400 Bad Request)
+
+```json
+{
+  "error": "Invalid input data. Please check the request parameters."
+}
+```
+
+---
+
+# 15. Currency Format Processing API Documentation
 
 This API allows you to format a total price using the user's country-specific currency.
 
@@ -1086,14 +1153,14 @@ Format a total price using the user's country-specific currency.
 
 Request
 
-- **Headers:** Authentication headers may be required.
-
-- **Request Parameters:**
-  - `totalPrice` (float, required): The total price value to be formatted.
+| Headers         | Content-Type: application/json |
+| --------------- | ----------------------------- |
+| Request Body    |                            |
+| - `totalPrice`  | (float, required)            |
 
 Example Request
 
-```http
+```https
 POST /processFormat
 Content-Type: application/json
 
@@ -1127,9 +1194,10 @@ Example Error Response (400 Bad Request)
   "error": "Invalid input data. Please check the request parameters."
 }
 ```
+
 ---
 
-# 15. Payment Calculation API Documentation
+# 16. Payment Calculation API Documentation
 
 This API allows you to calculate and display payment information for the specified number of agents.
 
@@ -1150,16 +1218,16 @@ Calculate and display payment information for the specified number of agents.
 
 Request
 
-- **Headers:** Authentication headers may be required.
-
-- **Request Parameters:**
-  - `number` (integer, required): The number of agents for the calculation.
-  - `oldAgents` (integer, required): The previous number of agents.
-  - `orderId` (integer, required): The order ID associated with the subscription.
+| Headers         | Authentication headers may be required. |
+| --------------- | --------------------------------------- |
+| Request Body    |                            |
+| - `number`      | (integer, required)            |
+| - `oldAgents`   | (integer, required)            |
+| - `orderId`     | (integer, required)            |
 
 Example Request
 
-```http
+```https
 POST /get-agent-inc-dec-cost
 Content-Type: application/json
 
@@ -1197,9 +1265,10 @@ Example Error Response (400 Bad Request)
   "error": "Invalid input data. Please check the request parameters."
 }
 ```
+
 ---
 
-# 16. Update User Session API Documentation
+# 17. Update User Session API Documentation
 
 This API allows users to update their session settings.
 
@@ -1220,14 +1289,14 @@ Update the user's session settings.
 
 Request
 
-- **Headers:** Authentication headers may be required.
-
-- **Request Parameters:**
-  - `isChecked` (boolean, optional): Indicates whether the user wants to update their session settings. If present, the value should be 'true' or 'false'.
+| Headers         | Authentication headers may be required. |
+| --------------- | --------------------------------------- |
+| Request Body    |                            |
+| - `isChecked`   | (boolean, optional)            |
 
 Example Request
 
-```http
+```https
 POST /update-session
 Content-Type: application/json
 
@@ -1261,4 +1330,5 @@ Example Error Response (400 Bad Request)
   "error": "Invalid input data. Please check the request parameters."
 }
 ```
+
 ---
