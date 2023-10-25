@@ -391,3 +391,317 @@ This API has rate limiting in place. Ensure you stay within the defined rate lim
 - This API returns tenant data in a structured JSON format, including information on tenants, their orders, deletion dates, domains, and database details.
 
 ---
+Certainly, here's an API documentation template for the "Delete Tenant" endpoint based on the code you provided. This documentation outlines the details of this specific API endpoint:
+
+---
+
+# Delete Tenant
+
+The `Delete Tenant` API allows you to delete a tenant within your application. This endpoint performs tenant deletion, as well as additional cleanup and related actions.
+
+## Base URL
+
+`https://api.example.com`
+
+## Endpoint
+
+- **Delete Tenant**: `DELETE /delete-tenant`
+
+## Request
+
+### Headers
+
+- `Authorization`: `Bearer YourAccessToken` (Authentication is required)
+
+### Request Parameters
+
+| Parameter | Type   | Description                                |
+| --------- | ------ | ------------------------------------------ |
+| `id`      | string | The ID of the tenant to be deleted.        |
+| `orderId` | string | (Optional) The ID of the associated order. |
+
+**Example Request:**
+
+```json
+DELETE /delete-tenant?id=1&orderId=123
+```
+
+### Response
+
+**Success Response**
+
+- **HTTP Status Code**: 200 OK
+
+```json
+{
+  "message": "Tenant deleted successfully."
+}
+```
+
+**Error Responses**
+
+- **HTTP Status Code**: 400 Bad Request
+
+```json
+{
+  "error": "Bad Request",
+  "message": "Invalid request. Please check your input data."
+}
+```
+
+- **HTTP Status Code**: 401 Unauthorized
+
+```json
+{
+  "error": "Unauthorized",
+  "message": "You are not authorized to delete tenants."
+}
+```
+
+- **HTTP Status Code**: 500 Internal Server Error
+
+```json
+{
+  "error": "Server Error",
+  "message": "An internal server error occurred while deleting the tenant."
+}
+```
+
+### Authentication
+
+The `Delete Tenant` endpoint requires authentication using API keys or tokens. Ensure you include the authentication credentials in the request headers.
+
+#### Example Authentication Header
+
+- `Authorization`: `Bearer YourAccessToken`
+
+## Error Handling
+
+In case of an error, the API returns structured error responses with corresponding HTTP status codes and JSON response objects containing error messages.
+
+## Notes
+
+- The `Delete Tenant` API performs tenant deletion and related cleanup actions, such as deleting associated cron jobs and records.
+- This API returns a success message upon successful tenant deletion and provides error messages for various error scenarios.
+- It supports an optional `orderId` parameter for deleting associated orders.
+- Proper authentication and authorization are required to access this endpoint.
+
+---
+Here's an API documentation template for the "Delete Cloud Instance for Client" endpoint based on the code you provided. This documentation outlines the details of this specific API endpoint:
+
+---
+
+# Delete Cloud Instance for Client
+
+The `Delete Cloud Instance for Client` API allows you to delete a cloud instance for a client based on an order number and a flag indicating whether the deletion should be performed.
+
+## Base URL
+
+`https://api.example.com`
+
+## Endpoint
+
+- **Delete Cloud Instance for Client**: `GET /delete/domain/{orderNumber}/{isDelete}`
+
+## Request Parameters
+
+| Parameter    | Type   | Description                                      |
+| ------------ | ------ | ------------------------------------------------ |
+| `orderNumber` | string | The order number associated with the cloud instance to be deleted. |
+| `isDelete`     | boolean | A boolean flag (0 or 1) indicating whether to perform the deletion. |
+
+**Example Request:**
+
+```json
+GET /delete/domain/ORD-001/1
+```
+
+### Response
+
+**Success Response**
+
+- **HTTP Status Code**: 200 OK
+
+```json
+{
+  "message": "Cloud instance successfully deleted."
+}
+```
+
+**Error Responses**
+
+- **HTTP Status Code**: 400 Bad Request
+
+```json
+{
+  "error": "Bad Request",
+  "message": "Invalid request. Please check your input data."
+}
+```
+
+- **HTTP Status Code**: 401 Unauthorized
+
+```json
+{
+  "error": "Unauthorized",
+  "message": "You are not authorized to delete the cloud instance."
+}
+```
+
+- **HTTP Status Code**: 500 Internal Server Error
+
+```json
+{
+  "error": "Server Error",
+  "message": "An internal server error occurred while deleting the cloud instance."
+}
+```
+
+### Authentication
+
+The `Delete Cloud Instance for Client` API requires proper authentication. The user making the request must be authenticated and authorized to perform this action.
+
+### Response Format
+
+The response format is JSON, containing a message to indicate the result of the deletion or an error message if something goes wrong.
+
+## Notes
+
+- The `Delete Cloud Instance for Client` API deletes a cloud instance based on an order number and a deletion flag.
+- Proper authentication and authorization are required to access this endpoint.
+- The API performs various checks and actions, such as deleting associated records, cron jobs, and licenses, based on the provided order number and deletion flag.
+
+---
+
+Here's an API documentation template for the "Enable Cloud" endpoint based on the code you provided. This documentation outlines the details of this specific API endpoint:
+
+---
+
+# Enable Cloud
+
+The `Enable Cloud` API allows you to enable or disable cloud functionality within your application. This API updates a configuration setting that controls the availability of cloud functionality.
+
+## Base URL
+
+`https://api.example.com`
+
+## Endpoint
+
+- **Enable Cloud**: `POST /enable/cloud`
+
+## Request Parameters
+
+| Parameter | Type   | Description                                      |
+| --------- | ------ | ------------------------------------------ |
+| `debug`   | boolean | A boolean flag indicating whether to enable (true) or disable (false) cloud functionality. |
+
+**Example Request:**
+
+```json
+POST /enable/cloud
+{
+  "debug": true
+}
+```
+
+### Response
+
+**Success Response**
+
+- **HTTP Status Code**: 200 OK
+
+```json
+{
+  "message": "Cloud functionality updated successfully."
+}
+```
+
+**Error Responses**
+
+- **HTTP Status Code**: 400 Bad Request
+
+```json
+{
+  "error": "Bad Request",
+  "message": "Invalid request. Please check your input data."
+}
+```
+
+- **HTTP Status Code**: 500 Internal Server Error
+
+```json
+{
+  "error": "Server Error",
+  "message": "An internal server error occurred while updating cloud functionality."
+}
+```
+
+### Authentication
+
+The `Enable Cloud` API may require proper authentication based on your application's requirements. The user making the request should have the necessary privileges to update cloud functionality.
+
+### Response Format
+
+The response format is JSON, containing a message to indicate the result of the cloud functionality update or an error message if something goes wrong.
+
+## Notes
+
+- The `Enable Cloud` API updates a configuration setting to enable or disable cloud functionality based on the provided `debug` flag.
+- Proper authentication and authorization may be required to access this endpoint.
+- The API returns a success message upon successfully updating cloud functionality and provides error messages for various error scenarios.
+
+---
+
+Here's an API documentation template for the "Domain Cloud Autofill" endpoint based on the code you provided. This documentation outlines the details of this specific API endpoint:
+
+---
+
+# Domain Cloud Autofill
+
+The `Domain Cloud Autofill` API provides a domain value for cloud services based on the user's company name. It generates a modified company name that can be used as part of a domain.
+
+## Base URL
+
+`https://api.example.com`
+
+## Endpoint
+
+- **Domain Cloud Autofill**: `GET /api/domain`
+
+## Request Parameters
+
+This API does not require specific request parameters. It automatically generates a domain value based on the user's company name.
+
+**Example Request:**
+
+```json
+GET /api/domain
+```
+
+### Response
+
+**Success Response**
+
+- **HTTP Status Code**: 200 OK
+
+```json
+{
+  "data": "modifiedcompanyname"
+}
+```
+
+### Authentication
+
+The `Domain Cloud Autofill` API may require proper authentication based on your application's requirements. Ensure that the user making the request is authenticated.
+
+### Response Format
+
+The response format is JSON, containing a modified company name that can be used as part of a domain.
+
+## Notes
+
+- The `Domain Cloud Autofill` API generates a domain value based on the user's company name.
+- It removes spaces from the company name and converts uppercase letters to lowercase.
+- The modified company name is returned as a response in JSON format.
+
+---
