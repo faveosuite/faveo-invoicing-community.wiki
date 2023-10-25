@@ -1,21 +1,21 @@
-# Tenant Creation API
+# 1. Tenant Creation API
 
-## Endpoint
+Endpoint
 
 - **URL:** `/create/tenant`
 - **Method:** POST
 
-## Description
+Description
 
 This API endpoint allows you to create a new tenant for a cloud-based service. Tenants are typically used in a multi-tenant system to provide isolated environments for different users or organizations.
 
-## Request
+Request
 
-### Headers
+Headers
 
 - **Content-Type:** application/json
 
-### Parameters
+Parameters
 
 | Name      | Type    | Description                                          |
 | --------- | ------- | ---------------------------------------------------- |
@@ -23,7 +23,7 @@ This API endpoint allows you to create a new tenant for a cloud-based service. T
 | `domain`  | string  | Required. The desired domain name for the tenant. Must follow a specific regex pattern. |
 | `userInfo` | integer | Optional. The ID of the user for which the tenant is being created. |
 
-### Example Request
+Example Request
 
 ```json
 POST /create/tenant
@@ -36,9 +36,9 @@ Content-Type: application/json
 }
 ```
 
-## Response
+Response
 
-### Success Response
+Success Response
 
 - **Status Code:** 200 OK
 - **Data:**
@@ -50,7 +50,7 @@ Content-Type: application/json
 }
 ```
 
-### Error Responses
+Error Responses
 
 - **Status Code:** 400 Bad Request
   - **Data:**
@@ -82,7 +82,7 @@ Content-Type: application/json
 }
 ```
 
-## Notes
+Notes
 
 - This API is responsible for creating new tenants for a cloud-based service.
 - The 'orderNo' and 'domain' parameters are required for the request.
