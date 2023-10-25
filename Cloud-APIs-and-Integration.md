@@ -285,6 +285,7 @@ Notes
 - The `View Tenant` API retrieves tenant data, subject to proper cloud configuration and authorization.
 - This API returns tenant data in a structured JSON format when accessed with valid authentication.
 - Error responses are provided for unauthorized access and internal server errors.
+- This is the final response now an API is called within the code also which for the cloud architecture if you finish creating a cloud architecture we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90List-tenant-details)
 
 ---
 
