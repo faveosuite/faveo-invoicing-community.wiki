@@ -95,6 +95,10 @@ Creating a complete API documentation from a code snippet is a comprehensive tas
 
 ---
 
+
+# Change Domain API
+
+
 The Change Domain API allows you to change the domain within a multi-tenant application. This API performs domain validation, interacts with a remote service, and handles responses accordingly.
 
 ## Base URL
@@ -195,5 +199,195 @@ This API has rate limiting in place. Ensure you stay within the defined rate lim
 - The API communicates with a remote service to change the domain. The remote service is responsible for processing the request and returning a response.
 
 ---
+Certainly, here's the API documentation specifically for the `View Tenant` endpoint:
 
-Please note that this is a simplified API documentation template. In a real-world scenario, you would need to provide more detailed information, including examples, request validation rules, and authentication mechanisms. Additionally, you should consider documenting other endpoints and features of your API.
+---
+
+#View Tenant
+
+The `View Tenant` API allows you to retrieve a list of tenant data, subject to proper cloud configuration and authorization.
+
+## Base URL
+
+`https://api.example.com`
+
+## Endpoint
+
+- **View Tenant**: `GET /view/tenant`
+
+## Request
+
+### Headers
+
+- `Authorization`: `Bearer YourAccessToken` (Authentication is required)
+
+### Response
+
+**Success Response**
+
+- **HTTP Status Code**: 200 OK
+
+```json
+{
+  "tenants": [
+    {
+      "id": 1,
+      "name": "Tenant 1",
+      "email": "tenant1@example.com"
+    },
+    {
+      "id": 2,
+      "name": "Tenant 2",
+      "email": "tenant2@example.com"
+    }
+  ]
+}
+```
+
+**Error Responses**
+
+- **HTTP Status Code**: 401 Unauthorized
+
+```json
+{
+  "error": "Unauthorized",
+  "message": "You are not authorized to view tenant data."
+}
+```
+
+- **HTTP Status Code**: 500 Internal Server Error
+
+```json
+{
+  "error": "Server Error",
+  "message": "An internal server error occurred while fetching tenant data."
+}
+```
+
+### Authentication
+
+The `View Tenant` endpoint requires authentication using API keys or tokens. Ensure you include the authentication credentials in the request headers.
+
+#### Example Authentication Header
+
+- `Authorization`: `Bearer YourAccessToken`
+
+## Error Handling
+
+In case of an error, the API returns structured error responses with corresponding HTTP status codes and JSON response objects containing error messages.
+
+## Rate Limiting
+
+This API has rate limiting in place. Ensure you stay within the defined rate limits to avoid being temporarily blocked from making requests.
+
+## Notes
+
+- The `View Tenant` API retrieves tenant data, subject to proper cloud configuration and authorization.
+- This API returns tenant data in a structured JSON format when accessed with valid authentication.
+- Error responses are provided for unauthorized access and internal server errors.
+
+---
+
+Certainly, I'll provide you with an API documentation template for the "Get Tenants" endpoint based on the code you provided. This documentation outlines the details of this specific API endpoint:
+
+---
+
+# Get Tenants
+ 
+The `Get Tenants` API allows you to retrieve a list of tenants with various information such as order details, deletion dates, and more. Access to this endpoint is restricted to users with admin privileges.
+
+## Base URL
+
+`https://api.example.com`
+
+## Endpoint
+
+- **Get Tenants**: `GET /get-tenants`
+
+## Request
+
+### Headers
+
+- `Authorization`: `Bearer YourAccessToken` (Authentication is required)
+
+### Response
+
+**Success Response**
+
+- **HTTP Status Code**: 200 OK
+
+```json
+{
+  "tenants": [
+    {
+      "id": 1,
+      "name": "Tenant 1",
+      "email": "tenant1@example.com",
+      "order": {
+        "order_id": 123,
+        "order_number": "ORD-001"
+      },
+      "deletion_day": "2023-12-31",
+      "domain": "example-tenant1.com",
+      "database_name": "tenant1_db",
+      "database_username": "tenant1_user"
+    },
+    {
+      "id": 2,
+      "name": "Tenant 2",
+      "email": "tenant2@example.com",
+      "order": {
+        "order_id": 124,
+        "order_number": "ORD-002"
+      },
+      "deletion_day": "2023-12-30",
+      "domain": "example-tenant2.com",
+      "database_name": "tenant2_db",
+      "database_username": "tenant2_user"
+    }
+  ]
+}
+```
+
+**Error Responses**
+
+- **HTTP Status Code**: 401 Unauthorized
+
+```json
+{
+  "error": "Unauthorized",
+  "message": "You are not authorized to view tenant data."
+}
+```
+
+- **HTTP Status Code**: 500 Internal Server Error
+
+```json
+{
+  "error": "Server Error",
+  "message": "An internal server error occurred while fetching tenant data."
+}
+```
+
+### Authentication
+
+The `Get Tenants` endpoint requires authentication using API keys or tokens. Ensure you include the authentication credentials in the request headers.
+
+#### Example Authentication Header
+
+- `Authorization`: `Bearer YourAccessToken`
+
+## Error Handling
+
+In case of an error, the API returns structured error responses with corresponding HTTP status codes and JSON response objects containing error messages.
+
+## Rate Limiting
+
+This API has rate limiting in place. Ensure you stay within the defined rate limits to avoid being temporarily blocked from making requests.
+
+## Notes
+
+- The `Get Tenants` API retrieves tenant data, subject to proper authentication and admin privileges.
+- This API returns tenant data in a structured JSON format, including information on tenants, their orders, deletion dates, domains, and database details.
+
+---
