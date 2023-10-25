@@ -9,13 +9,13 @@
 
 This API endpoint allows you to create a new tenant for a cloud-based service. Tenants are typically used in a multi-tenant system to provide isolated environments for different users or organizations.
 
-Request
+**Request**
 
-Headers
+**Headers**
 
 - **Content-Type:** application/json
 
-Parameters
+**Parameters**
 
 | Name      | Type    | Description                                          |
 | --------- | ------- | ---------------------------------------------------- |
@@ -23,7 +23,7 @@ Parameters
 | `domain`  | string  | Required. The desired domain name for the tenant. Must follow a specific regex pattern. |
 | `userInfo` | integer | Optional. The ID of the user for which the tenant is being created. |
 
-Example Request
+**Example Request**
 
 ```json
 POST /create/tenant
@@ -36,7 +36,7 @@ Content-Type: application/json
 }
 ```
 
-Response
+**Response**
 
 Success Response
 
@@ -82,7 +82,7 @@ Error Responses
 }
 ```
 
-Notes
+**Notes**
 
 - This API is responsible for creating new tenants for a cloud-based service.
 - The 'orderNo' and 'domain' parameters are required for the request.
@@ -102,21 +102,21 @@ Creating a complete API documentation from a code snippet is a comprehensive tas
 
 The Change Domain API allows you to change the domain within a multi-tenant application. This API performs domain validation, interacts with a remote service, and handles responses accordingly.
 
-Base URL
+**Base URL**
 
 `https://api.example.com`
 
-Endpoint
+**Endpoint**
 
 - **Change Domain**: `POST /change/domain`
 
-Request
+**Request**
 
-Headers
+**Headers**
 
 - `Content-Type`: `application/json`
 
-Request Parameters
+**Request Parameters**
 
 | Parameter      | Type   | Description                                            |
 | -------------- | ------ | ------------------------------------------------------ |
@@ -125,7 +125,7 @@ Request Parameters
 | `lic_code`      | string | License code for the operation.                      |
 | `product_id`    | integer | Product ID for the operation.                        |
 
-Example Request
+**Example Request**
 
 ```json
 POST /change/domain
@@ -138,7 +138,7 @@ POST /change/domain
 }
 ```
 
-Response
+**Response**
 
 Success Response
 
