@@ -61,4 +61,4 @@
 * [Verify Product](https://github.com/ladybirdweb/agorainvoicing/wiki/Verify-Product)
 * [Renewal URL](https://github.com/ladybirdweb/agorainvoicing/wiki/product-renewal-url)
 * [Cloud APIs and Integration](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration)
-     1. [Tenant Creation API](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#1-tenant-creation-api)
+    * [Tenant Creation API](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#1-tenant-creation-api)
