@@ -1077,74 +1077,8 @@ Example Error Response (400 Bad Request)
 ```
 ---
 
-# 14. Currency Formatting API Documentation
 
-This API allows you to format a given amount in the specified currency.
-
-Authentication
-
-This API may require authentication and authorization. Please refer to the authentication documentation for details.
-
-Base URL
-
-- Base URL: `https://yourapi.com`
-
-Format Currency
-
-Format a given amount in the specified currency.
-
-- **URL:** `/format-currency`
-- **Method:** POST
-
-Request
-
-| Headers         | Content-Type: application/json |
-| --------------- | ----------------------------- |
-| Request Body    |                            |
-| - `amount`      | (float, required)            |
-| - `currency`    | (string, required)           |
-
-Example Request
-
-```https
-POST /format-currency
-Content-Type: application/json
-
-{
-  "amount": 100.00,
-  "currency": "USD"
-}
-```
-
-Response
-
-Success Response (200 OK)
-
-- Describe the response format and the formatted value of the amount.
-
-Example Response (200 OK)
-
-```json
-{
-  "formatted_value": "$100.00"
-}
-```
-
-Error Response (4xx or 5xx)
-
-- Describe the possible error responses and their meanings.
-
-Example Error Response (400 Bad Request)
-
-```json
-{
-  "error": "Invalid input data. Please check the request parameters."
-}
-```
-
----
-
-# 15. Currency Format Processing API Documentation
+# 14. Currency Format Processing API Documentation
 
 This API allows you to format a total price using the user's country-specific currency.
 
@@ -1209,7 +1143,7 @@ Example Error Response (400 Bad Request)
 
 ---
 
-# 16. Payment Calculation API Documentation
+# 15. Payment Calculation API Documentation
 
 This API allows you to calculate and display payment information for the specified number of agents.
 
@@ -1280,7 +1214,7 @@ Example Error Response (400 Bad Request)
 
 ---
 
-# 17. Update User Session API Documentation
+# 16. Update User Session API Documentation
 
 This API allows users to update their session settings.
 
