@@ -1205,3 +1205,67 @@ Content-Type: application/json
   "error": "Invalid input data. Please check the request parameters."
 }
 ```
+Here's the API documentation for the `updateSession` method:
+
+# Update User Session API Documentation
+
+This API allows users to update their session settings.
+
+## Authentication
+
+This API may require authentication and authorization. Please refer to the authentication documentation for details.
+
+## Base URL
+
+- Base URL: `https://yourapi.com`
+
+## Update User Session
+
+Update the user's session settings.
+
+- **URL:** `/update-session`
+- **Method:** POST
+
+### Request
+
+- **Headers:** Authentication headers may be required.
+
+- **Request Parameters:**
+  - `isChecked` (boolean, optional): Indicates whether the user wants to update their session settings. If present, the value should be 'true' or 'false'.
+
+#### Example Request
+
+```http
+POST /update-session
+Content-Type: application/json
+
+{
+  "isChecked": true
+}
+```
+
+### Response
+
+#### Success Response (200 OK)
+
+- Describe the response format and the success message.
+
+#### Example Response (200 OK)
+
+```json
+{
+  "message": "Your a developer that's why you're checking this"
+}
+```
+
+#### Error Response (4xx or 5xx)
+
+- Describe the possible error responses and their meanings.
+
+#### Example Error Response (400 Bad Request)
+
+```json
+{
+  "error": "Invalid input data. Please check the request parameters."
+}
+```
