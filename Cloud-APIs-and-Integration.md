@@ -705,3 +705,72 @@ The response format is JSON, containing a modified company name that can be used
 - The modified company name is returned as a response in JSON format.
 
 ---
+
+Here's an API documentation template for the "Order Domain Cloud Autofill" endpoint based on the code you provided. This documentation outlines the details of this specific API endpoint:
+
+---
+
+# Order Domain Cloud Autofill
+
+The `Order Domain Cloud Autofill` API provides a domain value for cloud services based on the provided order ID. It retrieves the modified domain value associated with the specified order.
+
+## Base URL
+
+`https://api.example.com`
+
+## Endpoint
+
+- **Order Domain Cloud Autofill**: `POST /api/takeCloudDomain`
+
+## Request Parameters
+
+| Parameter  | Type   | Description                                      |
+| ---------- | ------ | ------------------------------------------ |
+| `orderId` | string | The order ID for which the modified domain value is requested. |
+
+**Example Request:**
+
+```json
+POST /api/takeCloudDomain
+{
+  "orderId": "ORD-001"
+}
+```
+
+### Response
+
+**Success Response**
+
+- **HTTP Status Code**: 200 OK
+
+```json
+{
+  "data": "modifieddomainvalue"
+}
+```
+
+**Error Response**
+
+- **HTTP Status Code**: 200 OK
+
+```json
+{
+  "data": ""
+}
+```
+
+### Authentication
+
+The `Order Domain Cloud Autofill` API may require proper authentication based on your application's requirements. Ensure that the user making the request is authenticated.
+
+### Response Format
+
+The response format is JSON, containing the modified domain value associated with the specified order. If no value is found, an empty string is returned.
+
+## Notes
+
+- The `Order Domain Cloud Autofill` API retrieves the modified domain value associated with the specified order ID.
+- It returns the modified domain value as a response in JSON format.
+- If no value is found, an empty string is returned in the response.
+
+---
