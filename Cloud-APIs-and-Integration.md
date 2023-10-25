@@ -96,7 +96,7 @@ Creating a complete API documentation from a code snippet is a comprehensive tas
 ---
 
 
-# Change Domain API
+# 2. Change Domain API
 
 
 The Change Domain API allows you to change the domain within a multi-tenant application. This API performs domain validation, interacts with a remote service, and handles responses accordingly.
@@ -201,7 +201,7 @@ Notes
 ---
 
 
-#View Tenant
+# 3. View Tenant
 
 The `View Tenant` API allows you to retrieve a list of tenant data, subject to proper cloud configuration and authorization.
 
@@ -219,7 +219,7 @@ Headers
 
 - `Authorization`: `Bearer YourAccessToken` (Authentication is required)
 
-### Response
+Response
 
 **Success Response**
 
@@ -290,7 +290,7 @@ Certainly, I'll provide you with an API documentation template for the "Get Tena
 
 ---
 
-# Get Tenants
+# 4. Get Tenants
  
 The `Get Tenants` API allows you to retrieve a list of tenants with various information such as order details, deletion dates, and more. Access to this endpoint is restricted to users with admin privileges.
 
@@ -391,7 +391,7 @@ Notes
 ---
 
 
-# Delete Tenant
+# 5. Delete Tenant
 
 The `Delete Tenant` API allows you to delete a tenant within your application. This endpoint performs tenant deletion, as well as additional cleanup and related actions.
 
@@ -485,7 +485,7 @@ Notes
 ---
 
 
-# Delete Cloud Instance for Client
+# 6. Delete Cloud Instance for Client
 
 The `Delete Cloud Instance for Client` API allows you to delete a cloud instance for a client based on an order number and a flag indicating whether the deletion should be performed.
 
@@ -568,7 +568,7 @@ Notes
 ---
 
 
-# Enable Cloud
+# 7. Enable Cloud
 
 The `Enable Cloud` API allows you to enable or disable cloud functionality within your application. This API updates a configuration setting that controls the availability of cloud functionality.
 
@@ -644,7 +644,7 @@ Notes
 ---
 
 
-# Domain Cloud Autofill
+# 8. Domain Cloud Autofill
 
 The `Domain Cloud Autofill` API provides a domain value for cloud services based on the user's company name. It generates a modified company name that can be used as part of a domain.
 
@@ -695,7 +695,7 @@ Notes
 ---
 
 
-# Order Domain Cloud Autofill
+# 9. Order Domain Cloud Autofill
 
 The `Order Domain Cloud Autofill` API provides a domain value for cloud services based on the provided order ID. It retrieves the modified domain value associated with the specified order.
 
@@ -761,7 +761,7 @@ Notes
 ---
 
 
-# Upgrade Cost Calculator API Documentation
+# 10. Upgrade Cost Calculator API Documentation
 
 This API allows you to calculate the cost of upgrading a service plan based on the number of agents and other parameters.
 
@@ -855,7 +855,7 @@ Error Handling
 ---
 
 
-# Agent Alteration API Documentation
+# 11. Agent Alteration API Documentation
 
 This API allows you to perform agent-related alterations in the cloud service.
 
@@ -925,7 +925,7 @@ Example Error Response (400 Bad Request)
 ----
 
 
-# Upgrade/Downgrade Cloud Service API Documentation
+# 12. Upgrade/Downgrade Cloud Service API Documentation
 
 This API allows you to initiate an upgrade or downgrade of a cloud service plan, providing details about the payment calculations.
 
@@ -988,7 +988,7 @@ Example Error Response (400 Bad Request)
 ---
 
 
-# Currency Formatting API Documentation
+# 13. Currency Formatting API Documentation
 
 This API allows you to format a given amount in the specified currency.
 
@@ -1054,7 +1054,7 @@ Example Error Response (400 Bad Request)
 ```
 ---
 
-# Currency Format Processing API Documentation
+# 14. Currency Format Processing API Documentation
 
 This API allows you to format a total price using the user's country-specific currency.
 
@@ -1118,7 +1118,7 @@ Example Error Response (400 Bad Request)
 ```
 ---
 
-# Payment Calculation API Documentation
+# 15. Payment Calculation API Documentation
 
 This API allows you to calculate and display payment information for the specified number of agents.
 
@@ -1188,7 +1188,7 @@ Example Error Response (400 Bad Request)
 ```
 ---
 
-# Update User Session API Documentation
+# 16. Update User Session API Documentation
 
 This API allows users to update their session settings.
 
