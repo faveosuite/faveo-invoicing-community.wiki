@@ -485,7 +485,7 @@ Notes
 - This API returns a success message upon successful tenant deletion and provides error messages for various error scenarios.
 - It supports an optional `orderId` parameter for deleting associated orders.
 - Proper authentication and authorization are required to access this endpoint.
-- - This is the final response now an API is called within the code also which for the cloud architecture if you finish deleting a cloud tenant we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90-Delete-Cloud)
+- This is the final response now an API is called within the code also which for the cloud architecture if you finish deleting a cloud tenant we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90-Delete-Cloud)
 
 ---
 
@@ -569,6 +569,8 @@ Notes
 - The `Delete Cloud Instance for Client` API deletes a cloud instance based on an order number and a deletion flag.
 - Proper authentication and authorization are required to access this endpoint.
 - The API performs various checks and actions, such as deleting associated records, cron jobs, and licenses, based on the provided order number and deletion flag.
+- This is the final response now an API is called within the code also which for the cloud architecture if you finish deleting a cloud tenant we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90-Delete-Cloud)
+- This deletes order of the client as well
 
 ---
 
@@ -927,6 +929,8 @@ Example Error Response (400 Bad Request)
   "error": "Invalid input data. Please check the request parameters."
 }
 ```
+Note:
+- After the payment for the agent is complete an event is fired to trigger to do the changes on the cloud and the API format that we follow on the cloud is [check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90-Change-number-of-agents)
 ----
 
 
@@ -990,6 +994,8 @@ Example Error Response (400 Bad Request)
   "error": "Invalid input data. Please check the request parameters."
 }
 ```
+Note:
+- After the payment for the upgrade or downgrade of plan is complete an event is fired to triggerthe changes on the cloud and the API format that we follow on the cloud is [check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90Change-plan)
 ---
 
 
