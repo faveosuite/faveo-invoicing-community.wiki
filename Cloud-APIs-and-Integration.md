@@ -1,7 +1,3 @@
-
-![Screen Shot 2023-10-26 at 10 24 38 AM](https://github.com/ladybirdweb/agora-invoicing-community/assets/79452740/88feae56-f7d3-4742-8f71-efc4780f8086)
-
-
 # 1. Tenant Creation API
 
 **Endpoint**
