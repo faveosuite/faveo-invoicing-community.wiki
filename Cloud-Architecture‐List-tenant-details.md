@@ -6,7 +6,9 @@
 
 #### Request Parameters
 
-- `app_key` (string, required): Your secret key.
+| Parameter Name | Type   | Required | Description                  |
+| -------------- | ------ | -------- | ---------------------------- |
+| `app_key`      | string | required | Your secret key.             |
 
 #### Sample Request
 
