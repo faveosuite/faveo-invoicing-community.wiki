@@ -6,10 +6,12 @@
 
 #### Request Parameters
 
-- `app_key` (string, required): Your secret key.
-- `installation_path` (string, required): The installation path of the tenant.
-- `licenseCode` (string, required): The new license code.
-- `product_id` (integer, required): The product ID.
+| Parameter Name | Type   | Required | Description                         |
+| -------------- | ------ | -------- | ----------------------------------- |
+| `app_key`      | string | required | Your secret key.                    |
+| `installation_path` | string | required | The installation path of the tenant. |
+| `licenseCode` | string | required | The new license code.                |
+| `product_id`   | integer | required | The product ID.                       |
 
 #### Sample Request
 
