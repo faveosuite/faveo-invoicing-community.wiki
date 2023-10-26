@@ -6,8 +6,11 @@
 
 #### Request Parameters
 
-- `app_key` (string, required): Your secret key.
-- `id` (string, required): The ID of the tenant to be deleted.
+| Parameter Name | Type   | Required | Description               |
+| -------------- | ------ | -------- | ------------------------- |
+| `app_key`      | string | required | Your secret key.          |
+| `id`           | string | required | The ID of the tenant to be deleted. |
+
 
 #### Sample Request
 
