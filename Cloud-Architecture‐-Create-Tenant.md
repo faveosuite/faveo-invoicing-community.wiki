@@ -6,12 +6,14 @@
 
 #### Request Parameters
 
-- `app_key` (string, required): Your secret key.
-- `domain` (string, required): The domain name of the new tenant.
-- `username` (string, required): The username for the admin user.
-- `product` (string, required): The product for the new tenant.
-- `product_id` (integer, required): The product ID.
-- `lic_code` (string, required): The license code for the new tenant.
+| Parameter Name | Type    | Required | Description                               |
+| -------------- | ------- | -------- | ----------------------------------------- |
+| `app_key`      | string  | required | Your secret key.                           |
+| `domain`       | string  | required | The domain name of the new tenant.        |
+| `username`     | string  | required | The username for the admin user.          |
+| `product`      | string  | required | The product for the new tenant.           |
+| `product_id`   | integer | required | The product ID.                            |
+| `lic_code`     | string  | required | The license code for the new tenant.      |
 
 #### Sample Request
 
