@@ -8,10 +8,12 @@
 
 #### Request Parameters
 
-- `app_key` (string, required): Your secret key.
-- `installation_path` (string, required): The installation path of the tenant.
-- `licenseCode` (string, required): The new license code.
-- `old_lic_code` (string, required): The old license code.
+| Parameter Name | Type   | Required | Description                          |
+| -------------- | ------ | -------- | ------------------------------------ |
+| `app_key`      | string | required | Your secret key.                     |
+| `installation_path` | string | required | The installation path of the tenant. |
+| `licenseCode` | string | required | The new license code.                 |
+| `old_lic_code` | string | required | The old license code.                 |
 
 #### Sample Request
 
