@@ -1,3 +1,27 @@
+# Architecture Overview
+
+![Screen Shot 2023-10-26 at 11 11 13 AM](https://github.com/ladybirdweb/agora-invoicing-community/assets/79452740/fab66931-a977-4b75-b9c8-e254b0a89b75)
+
+  Yes now Let's get an overview of how the communication between these applications happens. Few models will have to work in tandem for this handshake between architectures to work as expected but it's simple
+
+Step 1: The client makes a request on to Agora invoicing that it could be creating a new cloud, changing domain etc.
+
+Step 2: Once this request is received by Agora invoicing it will process the data perform a few actions and then pass the request on to the Agora license manager, This is mainly an event where the request is sent Agora license manager and it will perform the necessary actions like creating a license, editing a license etc.  
+
+Step 3: Once the step 2 event is fired, agora invoicing tries to communicate with your cloud model or self-hosted model, And the billing sends the data in a particular format and these formats are mentioned in various APIs given below.
+
+Step 4: Now this step does whatever action you have defined in your model. In our case, it was database creation, S3 bucket creation etc.
+
+Step 5: Once those actions are done step 5 is optional if you have changes and updation to be done on the license manager you should trigger that from your application. 
+
+Step 6: Agora license manager will provide certain content headers and these headers will tell you if the action was a success or a failure
+
+Step 7: If all this is done well Agora Invoicing gets a positive response with formatted data and the response format that Agora Invoicing accepts is given in various APIs mentioned below.
+
+Step 8: Billing then formats this data further and then performs if any action is pending and then shows an appropriate response to the client
+
+
+
 # 1. Tenant Creation API
 
 **Endpoint**
