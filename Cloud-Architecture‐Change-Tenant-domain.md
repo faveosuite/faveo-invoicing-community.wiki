@@ -6,10 +6,12 @@
 
 #### Request Parameters
 
-- `app_key` (string, required): Your secret key.
-- `currentDomain` (string, required): The current domain of the tenant.
-- `newDomain` (string, required): The new domain for the tenant.
-- `lic_code` (string, required): The new license code.
+| Parameter Name  | Type   | Required | Description              |
+| --------------- | ------ | -------- | ------------------------ |
+| `app_key`       | string | required | Your secret key.         |
+| `currentDomain` | string | required | The current domain of the tenant. |
+| `newDomain`     | string | required | The new domain for the tenant.     |
+| `lic_code`      | string | required | The new license code.             |
 
 #### Sample Request
 
