@@ -1,6 +1,6 @@
 # Architecture Overview
 
-![Screen Shot 2023-10-26 at 11 11 13 AM](https://github.com/ladybirdweb/agora-invoicing-community/assets/79452740/fab66931-a977-4b75-b9c8-e254b0a89b75)
+![Agora Architecture Overview](https://github.com/ladybirdweb/agora-invoicing-community/assets/79452740/54097143-c93c-4334-8834-b4d5738351ed)
 
   Yes now Let's get an overview of how the communication between these applications happens. Few models will have to work in tandem for this handshake between architectures to work as expected but it's simple
 
