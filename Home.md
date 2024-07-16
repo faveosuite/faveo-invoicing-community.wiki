@@ -78,5 +78,5 @@
     * [Currency Format Processing API Documentation](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#14-currency-format-processing-api-documentation)
     * [Payment Calculation API Documentation](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#15-payment-calculation-api-documentation)
     * [Update User Session API Documentation](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#16-update-user-session-api-documentation)
-* [Product Details API Documentation](https://github.com/ladybirdweb/agora-invoicing-community/wiki/product-detail-APIs-#17-product-details-api-documentation)
+* [Product Details API Documentation](https://github.com/ladybirdweb/agora-invoicing-community/wiki/product-detail-APIs-#17-product-details#17-api-documentation)
 
