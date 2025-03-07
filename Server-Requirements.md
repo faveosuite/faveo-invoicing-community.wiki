@@ -5,7 +5,7 @@ The Faveo Invoicing has a few system requirements.
 * **MySQL Version:** >= 5.x.  
 * **Application server:** Apache, Nginx. Make sure pretty url or search engine friendly url are enabled in the web server
 
-Below are the PHP extensions that are required for installing Agora:
+Below are the PHP extensions that are required for installing Faveo Invoicing:
 
 * OpenSSL PHP Extension
 * PDO PHP Extension
@@ -23,10 +23,10 @@ If you are unsure whether your server meets these requirements, please check wit
 
 **Faveo Probe:**
 
-Use Faveo probe to test if your server is suitable to install/run Agora
+Use Faveo probe to test if your server is suitable to install/run Faveo Invoicing
 
 **Link:** https://github.com/ladybirdweb/faveo-probe
 
 **PS:** Faveo probe cannot test if pretty url or search engine friendly url's are enabled on your server
 
-After the server configuration has been done and above listed items are installed and configured you can get started with Agora installation using GUI installation wizard
+After the server configuration has been done and above listed items are installed and configured you can get started with Faveo Invoicing installation using GUI installation wizard
