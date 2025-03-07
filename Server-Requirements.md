@@ -1,4 +1,4 @@
-The Agora has a few system requirements.
+The Faveo Invoicing has a few system requirements.
 
 * **Operating System:** Linux (RedHat, Fedora, CentOS, Debian, Ubuntu, etc.). We have not yet tested on Windows or Mac OS for production.  
 * **PHP Version:** 8.1 or higher. 
