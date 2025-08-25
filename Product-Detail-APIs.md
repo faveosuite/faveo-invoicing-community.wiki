@@ -49,10 +49,10 @@ api/v1/pricing/data
     <td class="tg-yw4l">Id of the group</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">country</td>
+    <td class="tg-yw4l">ipAddress</td>
     <td class="tg-yw4l">String</td>
     <td class="tg-yw4l">Required</td>
-    <td class="tg-yw4l">Country code (char-2)</td>
+    <td class="tg-yw4l">User's Ip Address</td>
   </tr>
 </table>
 
