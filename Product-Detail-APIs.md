@@ -54,6 +54,13 @@ api/v1/pricing/data
     <td class="tg-yw4l">Required</td>
     <td class="tg-yw4l">User's Ip Address</td>
   </tr>
+  <tr>
+    <td class="tg-yw4l">Country</td>
+    <td class="tg-yw4l">String</td>
+    <td class="tg-yw4l">Required</td>
+    <td class="tg-yw4l">Country Code of user</td>
+  </tr>
+
 </table>
 
 ### HTTP Method:
