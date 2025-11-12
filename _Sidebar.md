@@ -81,4 +81,4 @@
 ## Client Panel
 
 **Login** 
-* [LoginPage](https://github.com/ladybirdweb/agorainvoicing/wiki/Login-page)
+* [LoginPage](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api)
