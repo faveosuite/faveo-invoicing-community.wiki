@@ -1,6 +1,6 @@
 **Login Api's**
 
-### 1. Login
+### 1. Check Login Credentials
 
 - **Endpoint**: `/login`
 - **Method**: `POST`
@@ -51,3 +51,50 @@ Content-Type: application/json
   "message": "verify-2fa"
 }
 ```
+
+### 2. Login Page Data
+
+- **Endpoint**: `/login`
+- **Method**: `GET`
+- **Description**: Fetches the login page configuration, including reCAPTCHA, API keys, and third-party login status.
+
+#### Request Parameters
+
+| Parameter Name | Type | Required | Description |
+| --------------- | ---- | -------- | ------------ |
+| *(none)* | — | — | This endpoint does not require any parameters. |
+
+#### Sample Request
+
+```http
+GET /login
+Content-Type: application/json
+```
+#### Sample Response
+
+```
+{
+  "success": true,
+  "message": "LoginPage",
+  "data": {
+    "status": {
+      "recaptcha_status": 1,
+      "v3_recaptcha_status": 0,
+      "msg91_status": 0,
+      "emailverification_status": 1,
+      "terms": 1
+    },
+    "apiKeys": {
+      "nocaptcha_sitekey": "6LfnukwrAAAAANytUipCNTbtsdQSGgRDRVJ-cB4M",
+      "captcha_secretCheck": "6LfnukwrAAAAANS9fKBp-niE0TGlF7czdyJ7xg2t",
+      "msg91_auth_key": "54870AUWW1iZ9Ze5e5689daP1",
+      "terms_url": "https://faveohelpdesk.com"
+    },
+    "analyticsTag": "G-6G5FXVGRYN",
+    "location": {},
+    "google_status": 0,
+    "github_status": 0,
+    "twitter_status": 0,
+    "linkedin_status": 0
+  }
+}```
