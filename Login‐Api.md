@@ -72,7 +72,7 @@ Content-Type: application/json
 ```
 #### Sample Response
 
-```
+```json
 {
   "success": true,
   "message": "LoginPage",
