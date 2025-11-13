@@ -100,3 +100,44 @@ Content-Type: application/json
   }
 }
 ```
+### 3. Get Countries
+
+- **Endpoint**: `/get-countries`
+- **Method**: `GET`
+- **Description**: Retrieves a list of countries with their respective ISO country codes.
+
+#### Request Parameters
+
+| Parameter Name | Type | Required | Description |
+| --------------- | ---- | -------- | ------------ |
+| *(none)* | — | — | This endpoint does not require any parameters. |
+
+#### Sample Request
+
+```http
+GET /get-countries
+Content-Type: application/json
+```
+
+#### Sample Response
+
+```json
+{
+{
+  "success": true,
+  "message": "countries",
+  "data": {
+    "AF": "Afghanistan",
+    "AL": "Albania",
+    "DZ": "Algeria",
+    "AS": "American Samoa",
+    "AD": "Andorra",
+    "AO": "Angola",
+    "AI": "Anguilla",
+    "AG": "Antigua and Barbuda",
+    "AR": "Argentina",
+    "AM": "Armenia"
+  }
+}
+}
+```
