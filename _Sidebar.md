@@ -82,4 +82,4 @@
 
 * [Login](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api)
   * [Check Login Credentials](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#1-check-login-credentials)
-  * [Login Page](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#2-login-page)
+  * [Login Page Data](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#2-login-page-data)
