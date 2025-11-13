@@ -81,4 +81,5 @@
 ## Client Panel
 
 * [Login](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api)
-  * [LoginPage](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#1-login-page)
+  * [Check Login Credentials](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#1-check-login-credentials)
+  * [Login Page](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#2-login-page)
