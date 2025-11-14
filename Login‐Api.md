@@ -141,3 +141,67 @@ Content-Type: application/json
 }
 }
 ```
+
+### 3. Register User
+
+- **Endpoint**: `auth/register`
+- **Method**: `POST`
+- **Description**: Registers a new user by collecting personal details, contact information, password, and verifying reCAPTCHA.
+
+#### Request Parameters
+
+| Parameter Name          | Type    | Required | Description |
+| ------------------------ | ------- | -------- | ----------- |
+| `first_name`            | string  | required | User's first name |
+| `last_name`             | string  | required | User's last name |
+| `email`                 | string  | required | User's email address |
+| `company`               | string  | optional | Company or organization name |
+| `address`               | string  | required | User's address |
+| `country`               | string  | required | ISO country code (e.g., `IN`) |
+| `mobile`                | string  | required | User's mobile number |
+| `mobile_code`           | string  | required | Country calling code (e.g., `91`) |
+| `mobile_country_iso`    | string  | required | ISO mobile country code |
+| `state`                 | string  | required | ISO state code (e.g., `IN-KA`) |
+| `password`              | string  | required | User's password |
+| `password_confirmation` | string  | required | Must match password |
+| `g-recaptcha-response`  | string  | required | Google reCAPTCHA token |
+| `registerForm`          | array   | optional | Internal encrypted form/session tokens |
+| `terms`                 | string  | required | `"true"` if terms are accepted |
+| `register`              | string  | optional | Internal field |
+
+#### Sample Request
+
+```http
+POST auth/register
+Content-Type: application/json
+
+{
+  "first_name": "John",
+  "last_name": "Doe",
+  "email": "john@example.com",
+  "company": "Example Corp",
+  "address": "123 Main Street",
+  "country": "US",
+  "mobile": "9876543210",
+  "mobile_code": "1",
+  "mobile_country_iso": "US",
+  "state": "US-CA",
+  "password": "Example@123",
+  "password_confirmation": "Example@123",
+  "g-recaptcha-response": "exampleRecaptchaTokenXYZ",
+  "registerForm": {
+    "abc123xyz": "",
+    "def456uvw": "encryptedValueHere"
+  },
+  "terms": "true",
+  "register": ""
+}
+```
+
+#### Sample Response
+```json
+{
+  "success": true,
+  "message": "Registered Successfully"
+}
+```
