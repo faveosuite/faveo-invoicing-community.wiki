@@ -90,7 +90,7 @@
   * [Installation](./Installation)
   * [Callbacks](./Callbacks)
   * [Reports](./Reports)
-  * Server Notifications](./Server-Notifications)
+  * [Server Notifications](./Server-Notifications)
   * [General Settings](./General-Settings)
   * [Cleanup Settings](./Cleanup-Settings)
   * [API Keys](./API-Keys)
