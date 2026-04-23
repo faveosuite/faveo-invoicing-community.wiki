@@ -93,7 +93,7 @@
   * [Server Notifications](./Server-Notifications)
   * [General Settings](./General-Settings)
   * [Cleanup Settings](./Cleanup-Settings)
-  * [API Keys](./API-Keys)
+  * [API Keys](./API-Keys1)
   * [Banned IP](./Banned-IP)
   * [Whitelist IP](./Whitelist-IP)
   * [Configuration Generator](./Configuration-Generator)
