@@ -55,10 +55,6 @@
 * [Frequently Asked Questions](https://github.com/faveosuite/faveo-invoicing-community/wiki/License-Manager-Frequently-Asked-Questions)
 * [API Documentation](https://github.com/faveosuite/faveo-invoicing-community/wiki/License-Manager-API-Documentation)
 
-## Contribute & Feedback
-* [Contribution Guide](https://github.com/ladybirdweb/agorainvoicing/wiki/Contribution-Guide)
-* [Support the community edition](https://github.com/ladybirdweb/agorainvoicing/wiki/Support-the-community-edition)
-
 ## API
 * [Overview](https://github.com/ladybirdweb/agorainvoicing/wiki/API-Overview)
 * [Check the Domain](https://github.com/ladybirdweb/agorainvoicing/wiki/Check-the-Domain)
@@ -85,3 +81,6 @@
     * [Update User Session API Documentation](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#16-update-user-session-api-documentation)
 * [Product Details API Documentation](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Product-Detail-APIs)
 
+## Contribute & Feedback
+* [Contribution Guide](https://github.com/ladybirdweb/agorainvoicing/wiki/Contribution-Guide)
+* [Support the community edition](https://github.com/ladybirdweb/agorainvoicing/wiki/Support-the-community-edition)
