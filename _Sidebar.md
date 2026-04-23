@@ -48,10 +48,6 @@
 * [My-Orders](https://github.com/ladybirdweb/agorainvoicing/wiki/My-Orders)
 * [My-Invoices](https://github.com/ladybirdweb/agorainvoicing/wiki/My-Invoices)
 
-## Contribute & Feedback
-* [Contribution Guide](https://github.com/ladybirdweb/agorainvoicing/wiki/Contribution-Guide)
-* [Support the community edition](https://github.com/ladybirdweb/agorainvoicing/wiki/Support-the-community-edition)
-
 ## API
 * [Overview](https://github.com/ladybirdweb/agorainvoicing/wiki/API-Overview)
 * [Check the Domain](https://github.com/ladybirdweb/agorainvoicing/wiki/Check-the-Domain)
@@ -109,3 +105,6 @@
   * [Login Page Data](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#2-login-page-data)
   * [Get Countries](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#3-get-countries)
 
+## Contribute & Feedback
+* [Contribution Guide](https://github.com/ladybirdweb/agorainvoicing/wiki/Contribution-Guide)
+* [Support the community edition](https://github.com/ladybirdweb/agorainvoicing/wiki/Support-the-community-edition)
