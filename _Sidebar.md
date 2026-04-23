@@ -1,8 +1,7 @@
-## Installation and Upgrade Guide
-* [Server Requirement](https://github.com/ladybirdweb/agorainvoicing/wiki/Server-Requirements)
-* [Installation with Apache 2.4](https://github.com/ladybirdweb/agorainvoicing/wiki/Installation-with-Apache-2.4)
-* [Installation with cPanel](https://github.com/ladybirdweb/agorainvoicing/wiki/Installation-with-cPanel)
-* [Cron Job or any Job scheduler](https://github.com/ladybirdweb/agorainvoicing/wiki/Cron-Job-or-any-Job-scheduler)
+## Installation and Update Guide
+* [Installation](https://docs.faveohelpdesk.com/)
+* [Update Guide](https://github.com/faveosuite/faveo-invoicing-community/wiki/How-to-update-Faveo-Invoicing)
+
 
 ## Admin Panel
 
@@ -110,5 +109,3 @@
   * [Login Page Data](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#2-login-page-data)
   * [Get Countries](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#3-get-countries)
 
-## How to update
-* [Update Guide](https://github.com/faveosuite/faveo-invoicing-community/wiki/How-to-update-Faveo-Invoicing)
