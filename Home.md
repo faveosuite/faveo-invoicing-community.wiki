@@ -48,7 +48,11 @@ Faveo Invoicing installation follows the same process as Faveo Helpdesk. For det
 * [My-Invoices](https://github.com/ladybirdweb/agorainvoicing/wiki/My-Invoices)
 
 ## License manager
-https://github.com/faveosuite/faveo-invoicing-community/wiki/License-Manager
+* [Overview](https://github.com/faveosuite/faveo-invoicing-community/wiki/License-Manager)
+* [Protecting Your Script](https://github.com/faveosuite/faveo-invoicing-community/wiki/LM-Protecting-Your-Script)
+* [Troubleshooting](https://github.com/faveosuite/faveo-invoicing-community/wiki/License-Manager-Troubleshooting)
+* [Frequently Asked Questions](https://github.com/faveosuite/faveo-invoicing-community/wiki/License-Manager-Frequently-Asked-Questions)
+* [API Documentation](https://github.com/faveosuite/faveo-invoicing-community/wiki/License-Manager-API-Documentation)
 
 ## Contribute & Feedback
 * [Contribution Guide](https://github.com/ladybirdweb/agorainvoicing/wiki/Contribution-Guide)
