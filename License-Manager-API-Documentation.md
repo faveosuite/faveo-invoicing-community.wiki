@@ -1,7 +1,7 @@
 ## Enabling And Configuring API
 
 
-With the help of Auto Faveo Licenser API, you can perform any action from a remote script. Just enable API using the Software Settings » Advanced Settings tab and send all requests to URL where Agora License manager is installed
+With the help of Faveo Licenser API, you can perform any action from a remote script. Just enable API using the Software Settings » Advanced Settings tab and send all requests to URL where Faveo License manager is installed
 
 Before API can be accessed, a new API key should be created using the API Keys » Add New API Key tab. Application allows creating multiple API keys with different permissions; therefore, you can grant different permissions for different keys. Optionally, you can accept API requests only from specific IP address(es), so connections from other IPs will be blocked. Any API key can be activated/deactivated at any time.
 
