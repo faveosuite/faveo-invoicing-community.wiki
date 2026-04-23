@@ -84,3 +84,6 @@
   * [Check Login Credentials](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#1-check-login-credentials)
   * [Login Page Data](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#2-login-page-data)
   * [Get Countries](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#3-get-countries)
+
+## How to update
+* [Update Guide](https://github.com/faveosuite/faveo-invoicing-community/wiki/How-to-update-Faveo-Invoicing)
