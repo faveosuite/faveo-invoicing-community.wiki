@@ -1,22 +1,22 @@
 # Architecture Overview
 
-![Agora Architecture Overview](https://github.com/ladybirdweb/agora-invoicing-community/assets/79452740/54097143-c93c-4334-8834-b4d5738351ed)
+![Faveo Architecture Overview](https://github.com/faveosuite/faveo-invoicing-community/assets/79452740/54097143-c93c-4334-8834-b4d5738351ed)
 
   Yes now Let's get an overview of how the communication between these applications happens. Few models will have to work in tandem for this handshake between architectures to work as expected but it's simple
 
-Step 1: The client makes a request on to Agora invoicing that it could be creating a new cloud, changing domain etc.
+Step 1: The client makes a request on to Faveo invoicing that it could be creating a new cloud, changing domain etc.
 
-Step 2: Once this request is received by Agora invoicing it will process the data perform a few actions and then pass the request on to the Agora license manager, This is mainly an event where the request is sent Agora license manager and it will perform the necessary actions like creating a license, editing a license etc.  
+Step 2: Once this request is received by Faveo invoicing it will process the data perform a few actions and then pass the request on to the Faveo license manager, This is mainly an event where the request is sent Faveo license manager and it will perform the necessary actions like creating a license, editing a license etc.  
 
-Step 3: Once the step 2 event is fired, agora invoicing tries to communicate with your cloud model or self-hosted model, And the billing sends the data in a particular format and these formats are mentioned in various APIs given below.
+Step 3: Once the step 2 event is fired, Faveo invoicing tries to communicate with your cloud model or self-hosted model, And the billing sends the data in a particular format and these formats are mentioned in various APIs given below.
 
 Step 4: Now this step does whatever action you have defined in your model. In our case, it was database creation, S3 bucket creation etc.
 
 Step 5: Once those actions are done step 5 is optional if you have changes and updation to be done on the license manager you should trigger that from your application. 
 
-Step 6: Agora license manager will provide certain content headers and these headers will tell you if the action was a success or a failure
+Step 6: Faveo license manager will provide certain content headers and these headers will tell you if the action was a success or a failure
 
-Step 7: If all this is done well Agora Invoicing gets a positive response with formatted data and the response format that Agora Invoicing accepts is given in various APIs mentioned below.
+Step 7: If all this is done well Faveo Invoicing gets a positive response with formatted data and the response format that Faveo Invoicing accepts is given in various APIs mentioned below.
 
 Step 8: Billing then formats this data further and then performs if any action is pending and then shows an appropriate response to the client
 
@@ -114,7 +114,7 @@ Error Responses
 - The 'domain' parameter must follow a specific regex pattern.
 - Successful requests will return a status of "success" and a corresponding message.
 - Error responses include various status codes and descriptive error messages.
-- This is the final response now an API is called within the code also which for the cloud architecture if you finish creating a cloud architecture we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90-Create-Tenant)
+- This is the final response now an API is called within the code also which for the cloud architecture if you finish creating a cloud architecture we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/faveosuite/faveo-invoicing-community/wiki/Cloud-Architecture%E2%80%90-Create-Tenant)
 
 Creating a complete API documentation from a code snippet is a comprehensive task, and it typically involves providing information on endpoints, request parameters, response structures, authentication, and example requests and responses. Below, I'll provide a simplified outline for an API documentation based on the code you provided:
 
@@ -222,7 +222,7 @@ This API has rate limiting in place. Ensure you stay within the defined rate lim
 Notes
 
 - The API communicates with a remote service to change the domain. The remote service is responsible for processing the request and returning a response.
-- This is the final response now an API is called within the code also which for the cloud architecture if you finish creating a cloud architecture we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90Change-Tenant-domain)
+- This is the final response now an API is called within the code also which for the cloud architecture if you finish creating a cloud architecture we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/faveosuite/faveo-invoicing-community/wiki/Cloud-Architecture%E2%80%90Change-Tenant-domain)
 
 ---
 
@@ -309,7 +309,7 @@ Notes
 - The `View Tenant` API retrieves tenant data, subject to proper cloud configuration and authorization.
 - This API returns tenant data in a structured JSON format when accessed with valid authentication.
 - Error responses are provided for unauthorized access and internal server errors.
-- This is the final response now an API is called within the code also which for the cloud architecture if you finish creating a cloud architecture we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90List-tenant-details)
+- This is the final response now an API is called within the code also which for the cloud architecture if you finish creating a cloud architecture we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/faveosuite/faveo-invoicing-community/wiki/Cloud-Architecture%E2%80%90List-tenant-details)
 
 ---
 
@@ -414,7 +414,7 @@ Notes
 
 - The `Get Tenants` API retrieves tenant data, subject to proper authentication and admin privileges.
 - This API returns tenant data in a structured JSON format, including information on tenants, their orders, deletion dates, domains, and database details.
-- This is the final response now an API is called within the code also which for the cloud architecture if you finish creating a cloud architecture we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90List-tenant-details) here some extra info is appeneded to the collection from agora itself like order, Deletion day etc..
+- This is the final response now an API is called within the code also which for the cloud architecture if you finish creating a cloud architecture we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/faveosuite/faveo-invoicing-community/wiki/Cloud-Architecture%E2%80%90List-tenant-details) here some extra info is appeneded to the collection from faveo itself like order, Deletion day etc..
 
 ---
 
@@ -509,7 +509,7 @@ Notes
 - This API returns a success message upon successful tenant deletion and provides error messages for various error scenarios.
 - It supports an optional `orderId` parameter for deleting associated orders.
 - Proper authentication and authorization are required to access this endpoint.
-- This is the final response now an API is called within the code also which for the cloud architecture if you finish deleting a cloud tenant we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90-Delete-Cloud)
+- This is the final response now an API is called within the code also which for the cloud architecture if you finish deleting a cloud tenant we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/faveosuite/faveo-invoicing-community/wiki/Cloud-Architecture%E2%80%90-Delete-Cloud)
 
 ---
 
@@ -593,7 +593,7 @@ Notes
 - The `Delete Cloud Instance for Client` API deletes a cloud instance based on an order number and a deletion flag.
 - Proper authentication and authorization are required to access this endpoint.
 - The API performs various checks and actions, such as deleting associated records, cron jobs, and licenses, based on the provided order number and deletion flag.
-- This is the final response now an API is called within the code also which for the cloud architecture if you finish deleting a cloud tenant we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90-Delete-Cloud)
+- This is the final response now an API is called within the code also which for the cloud architecture if you finish deleting a cloud tenant we would suggest following this API structure for the API that will be present on the cloud [Check this format](https://github.com/faveosuite/faveo-invoicing-community/wiki/Cloud-Architecture%E2%80%90-Delete-Cloud)
 - This deletes order of the client as well
 
 ---
@@ -960,7 +960,7 @@ Example Error Response (400 Bad Request)
 }
 ```
 Note:
-- After the payment for the agent is complete an event is fired to trigger to do the changes on the cloud and the API format that we follow on the cloud is [check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90-Change-number-of-agents)
+- After the payment for the agent is complete an event is fired to trigger to do the changes on the cloud and the API format that we follow on the cloud is [check this format](https://github.com/faveosuite/faveo-invoicing-community/wiki/Cloud-Architecture%E2%80%90-Change-number-of-agents)
 ----
 
 
@@ -1028,7 +1028,7 @@ Example Error Response (400 Bad Request)
 }
 ```
 Note:
-- After the payment for the upgrade or downgrade of plan is complete an event is fired to triggerthe changes on the cloud and the API format that we follow on the cloud is [check this format](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-Architecture%E2%80%90Change-plan)
+- After the payment for the upgrade or downgrade of plan is complete an event is fired to triggerthe changes on the cloud and the API format that we follow on the cloud is [check this format](https://github.com/faveosuite/faveo-invoicing-community/wiki/Cloud-Architecture%E2%80%90Change-plan)
 ---
 
 
