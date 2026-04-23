@@ -72,7 +72,7 @@
     * [Currency Format Processing API Documentation](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#14-currency-format-processing-api-documentation)
     * [Payment Calculation API Documentation](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#15-payment-calculation-api-documentation)
     * [Update User Session API Documentation](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#16-update-user-session-api-documentation)
-* Client Panel
+* [Client Panel](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api)
   * [Login](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api)
   * [Check Login Credentials](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#1-check-login-credentials)
   * [Login Page Data](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#2-login-page-data)
