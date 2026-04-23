@@ -72,6 +72,11 @@
     * [Currency Format Processing API Documentation](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#14-currency-format-processing-api-documentation)
     * [Payment Calculation API Documentation](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#15-payment-calculation-api-documentation)
     * [Update User Session API Documentation](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#16-update-user-session-api-documentation)
+* Client Panel
+  * [Login](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api)
+  * [Check Login Credentials](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#1-check-login-credentials)
+  * [Login Page Data](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#2-login-page-data)
+  * [Get Countries](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#3-get-countries)
 
 ## License Manager API 
 
@@ -98,12 +103,6 @@
 - [Set Directory Path](./Set-Directory-Path)
 
 
-## Client Panel
-
-* [Login](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api)
-  * [Check Login Credentials](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#1-check-login-credentials)
-  * [Login Page Data](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#2-login-page-data)
-  * [Get Countries](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api#3-get-countries)
 
 ## Contribute & Feedback
 * [Contribution Guide](https://github.com/ladybirdweb/agorainvoicing/wiki/Contribution-Guide)
