@@ -1,8 +1,8 @@
-This documentation provides an overview of the Agora License Manager and its enhanced features for robust protection and flexibility.
+This documentation provides an overview of the License Manager and its enhanced features for robust protection and flexibility.
 
 ## Getting Started
 
-The Agora License Manager streamlines the management of software licenses by monitoring usage, ensuring the number of users or installations remains within the allowed limits, and license activation, renewal, and deactivation. It helps prevent unauthorized software usage while ensuring compliance with licensing agreements, and keeping everything organized and secure.
+The License Manager streamlines the management of software licenses by monitoring usage, ensuring the number of users or installations remains within the allowed limits, and license activation, renewal, and deactivation. It helps prevent unauthorized software usage while ensuring compliance with licensing agreements, and keeping everything organized and secure.
 
 ## Quick Dashboard Access for Administrators
 ![image](https://github.com/user-attachments/assets/8252fbde-5d5b-4732-81c8-b14c098d9993)
@@ -386,8 +386,8 @@ Configuration options in the License Manager allow administrators to manage and 
   * The Recaptcha Status in the License Manager indicates whether Google's reCAPTCHA feature is enabled (active) or disabled (inactive) on your system.
       * **Active:** If it is active, then protect the system from unauthorized activities by requiring users to complete verification challenges.
 
-**4. Agora Invoicing URL:**
-  * Specify the URL of your Agora invoicing system, which will be integrated to manage payments, invoicing, and billing-related activities for licenses.
+**4. Fave Invoicing URL:**
+  * Specify the URL of your Faveo invoicing system, which will be integrated to manage payments, invoicing, and billing-related activities for licenses.
 
 **5. Timezone Settings:**
   * This setting determines the time zone used by the license management system. Select the correct time zone from the dropdown menu to ensure accurate 
