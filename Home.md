@@ -1,5 +1,6 @@
 ## Installation and Upgrade Guide
-Faveo Invoicing installation follows the same process as Faveo Helpdesk. For detailed instructions, visit: https://docs.faveohelpdesk.com/
+* [Installation](https://docs.faveohelpdesk.com/)
+* [Update Guide](https://github.com/faveosuite/faveo-invoicing-community/wiki/How-to-update-Faveo-Invoicing)
 
 ## Admin Panel
 
