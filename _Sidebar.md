@@ -78,6 +78,31 @@
     * [Payment Calculation API Documentation](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#15-payment-calculation-api-documentation)
     * [Update User Session API Documentation](https://github.com/ladybirdweb/agora-invoicing-community/wiki/Cloud-APIs-and-Integration#16-update-user-session-api-documentation)
 
+## License Manager API 
+
+- [Product to License Manager](./Product-to-License-Manager)
+- [Authentication](./Authentication)
+- [2FA](./2FA)
+- [Dashboard](./Dashboard)
+- [Product](./Product)
+- [Version](./Version)
+- [Client](./Client)
+- [License](./License)
+- [Installation](./Installation)
+- [Callbacks](./Callbacks)
+- [Reports](./Reports)
+- [Server Notifications](./Server-Notifications)
+- [General Settings](./General-Settings)
+- [Cleanup Settings](./Cleanup-Settings)
+- [API Keys](./API-Keys)
+- [Banned IP](./Banned-IP)
+- [Whitelist IP](./Whitelist-IP)
+- [Configuration Generator](./Configuration-Generator)
+- [Exception Logs](./Exception-Logs)
+- [Search](./Search)
+- [Set Directory Path](./Set-Directory-Path)
+
+
 ## Client Panel
 
 * [Login](https://github.com/faveosuite/faveo-invoicing-community/wiki/Login%E2%80%90Api)
