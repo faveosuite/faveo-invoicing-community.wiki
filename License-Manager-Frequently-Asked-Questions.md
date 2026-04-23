@@ -75,14 +75,3 @@ This option prevents excessive callbacks and reports from being stored in Auto F
 Smart Reports ensure that only one report will be generated a day. In other words, if client performs hundreds of license verifications 7 days in a row, only 7 reports will be stored in database. This feature has no effect for properly activated licenses because verification is only performed every X days/weeks/months (defined by you) and doesn't cause excessive connections and reports.
 
 
-## What is Envato API token and how to obtain it?
-
-Envato API token is used by Envato Purchase Verification Plugin to fully automate licensing for authors who sell their products on Envato. This is how it works:
-
-* User is asked to enter his purchase code before using application. If code doesn’t exist in Auto Faveo Licenser database, plugin looks for a matching purchase on Envato. If purchase exists, plugin issues a new license for corresponding product and application starts working. Otherwise, user can’t run protected application until he enters a valid purchase code.
-
-* Plugin starts monitoring license on Envato. If purchase is cancelled or reversed, plugin automatically deactivates a corresponding license in Auto Faveo Licenser database and application stops working on user’s machine.
-
-* In case of any event (license activation or deactivation, support contract renewal, connection failure, etc.) plugin generates comprehensive reports in Auto Faveo Licenser administration dashboard, so authors can track all activities easily.
-
-API token can be obtained at Manage Your Apps section on Envato website. Click the Create a new token button and grant at least these permissions: View and search Envato sites, View your items' sales history, Verify purchases of your items. Once token is created, you will see its secret key. Copy/paste this token into the Envato API Token field at Software `Settings` » `Advanced Settings` tab and save the changes.
